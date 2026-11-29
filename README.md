@@ -18,5 +18,5 @@ one chapter per lecture, every point linked to the second of the video where it 
 ## Backup sources (checking only, never copied)
 - Backup notes (checking only, never copied): Simon Rea and Richie Dadhley, *Lectures on Quantum Theory* [PDF](https://tales.mbivert.com/Lectures_on_Quantum_Theory_complete.pdf), LaTeX [sreahw/schuller-quantum](https://github.com/sreahw/schuller-quantum); Apoorv Potnis, lecture 8 of TP-2 [apoorvpotnis/schuller_rigged_hilbert_spaces](https://github.com/apoorvpotnis/schuller_rigged_hilbert_spaces). No licence stated on any of them: all rights reserved.
 
-Full inventory of Schuller's material: `../lecture-notes-schuller-courses/SOURCES.md` (local).
+Full inventory of Schuller's material: `../archive-schuller-sources/SOURCES.md` (local archive).
 All rights on the lectures belong to their authors; these are personal, non-commercial study notes.
