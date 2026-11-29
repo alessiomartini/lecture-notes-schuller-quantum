@@ -55,5 +55,6 @@
 ## Decisioni e cose provate
 
 ## Log
+- 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses (materials/transcripts/raw/C5, C2); transcripts.py now finds them by the csv column n: 32 transcripts (11 TP-2, 21 QT), before 0.
 - 2026-11-29: tools/transcripts.py imports the shared core from the private repo yt-transcripts (clone it next to this repo); regenerated transcripts and videos.tex byte-identical.
 - 2026-11-21: repo creato
