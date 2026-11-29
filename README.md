@@ -13,6 +13,7 @@ one chapter per lecture, every point linked to the second of the video where it 
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-VYY.txt` (C = chapter, V = video of the chapter);
   `tools/whisper.py` transcribes lectures without captions. `materials/` is gitignored (third-party material, never committed).
+  Needs the private repo `alessiomartini/yt-transcripts` cloned next to this one (shared core).
 
 ## Backup sources (checking only, never copied)
 - Backup notes (checking only, never copied): Simon Rea and Richie Dadhley, *Lectures on Quantum Theory* [PDF](https://tales.mbivert.com/Lectures_on_Quantum_Theory_complete.pdf), LaTeX [sreahw/schuller-quantum](https://github.com/sreahw/schuller-quantum); Apoorv Potnis, lecture 8 of TP-2 [apoorvpotnis/schuller_rigged_hilbert_spaces](https://github.com/apoorvpotnis/schuller_rigged_hilbert_spaces). No licence stated on any of them: all rights reserved.
