@@ -10,46 +10,17 @@ Chapter numbering: csv row n -> chapter n + offset, video V1. Tutorial rows (kin
 the chapter of the preceding lecture (V2, V3, ...). Rows without a YouTube id are skipped (see CLAUDE.md).
 Run: python -I -X utf8 tools/transcripts.py
 """
-import csv, json
+import csv, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT.parent / 'yt-transcripts'))  # shared core (private repo alessiomartini/yt-transcripts)
+from transcripts_core import find_raw, write_transcript
+
 MAT = ROOT / 'materials'
-LINE_SECONDS = 20
 # (csv in materials/, chapter offset, caption language)
 SOURCES = [('videos-C5.csv', 0, 'de'), ('videos-C2.csv', 20, 'en')]
 
-
-def mmss(s):
-    s = int(s)
-    return f'{s // 3600}:{s // 60 % 60:02d}:{s % 60:02d}' if s >= 3600 else f'{s // 60}:{s % 60:02d}'
-
-
-def words_json3(path):
-    for ev in json.load(open(path, encoding='utf-8')).get('events', []):
-        for seg in ev.get('segs', []):
-            w = seg['utf8'].strip()
-            if w:
-                yield (ev['tStartMs'] + seg.get('tOffsetMs', 0)) / 1000, w
-
-
-def words_whisper(path):
-    for line in open(path, encoding='utf-8'):
-        t, _, text = line.rstrip('\n').partition('\t')
-        yield float(t), text
-
-
-def lines(words):
-    out, start, buf = [], None, []
-    for t, w in words:
-        start = t if start is None else start
-        buf.append(w)
-        if t - start >= LINE_SECONDS:
-            out.append((start, ' '.join(buf)))
-            start, buf = None, []
-    if buf:
-        out.append((start, ' '.join(buf)))
-    return out
 
 
 rows = []  # (chapter, video, lang, csv row)
@@ -73,19 +44,12 @@ for ch, v, lang, r in rows:
     vid = r['youtube']
     if not vid:
         continue
-    raw = MAT / 'transcripts/raw'
-    src = next(iter(sorted(raw.glob(f'{ch:03d}-{vid}.{lang}-orig.json3'))), None)
-    words = words_json3(src) if src else None
-    if not src:
-        src = next(iter(raw.glob(f'{ch:03d}-{vid}.whisper.txt')), None)
-        words = words_whisper(src) if src else None
+    src, words = find_raw([MAT / 'transcripts/raw'], (f'{ch:03d}-{vid}.{lang}-orig.json3',),
+                          f'{ch:03d}-{vid}.whisper.txt')
     if not src:
         continue
-    out = MAT / f'transcripts/C{ch:02d}-V{v:02d}.txt'
-    with open(out, 'w', encoding='utf-8') as f:
-        f.write(f"Chapter {ch} video {v}: {r['title']} | https://youtu.be/{vid} | {r['duration']} | "
-                f"lecturer: {r['lecturer']} | source: {src.name}\n")
-        for t, text in lines(words):
-            f.write(f'[{mmss(t)}] {text}\n')
+    write_transcript(MAT / f'transcripts/C{ch:02d}-V{v:02d}.txt',
+                     f"Chapter {ch} video {v}: {r['title']} | https://youtu.be/{vid} | {r['duration']} | "
+                     f"lecturer: {r['lecturer']} | source: {src.name}", words)
     done.append(f'C{ch:02d}-V{v:02d}')
 print(f'{len(rows)} videos in the csv files, transcripts for {done}')
