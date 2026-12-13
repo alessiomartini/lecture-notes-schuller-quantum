@@ -15,7 +15,7 @@
 - [x] Ch07 TP-2 L07 Spectral theorem (general)
 - [x] Ch08 TP-2 L08 Rigged Hilbert spaces (aufgetakelte Hilberträume)
 - [x] Ch09 TP-2 L09 General framework of QM: states and observables
-- [ ] Ch10 TP-2 L10 General framework of QM: best possible prediction of measurement results
+- [x] Ch10 TP-2 L10 General framework of QM: best possible prediction of measurement results
 - [ ] Ch11 TP-2 L11 General framework of QM: dynamics at and between measurements
 - [ ] Ch12 TP-2 L12 From the experimentum crucis to the general framework of QM (FAU.tv only, no YouTube id)
 - [ ] Ch13 TP-2 L13 Representations with respect to arbitrary observables (FAU.tv only, no YouTube id)
@@ -55,7 +55,7 @@
 ## Decisioni e cose provate
 
 ## Log
-- 2026-12-13: written ch09 (states as rays, pure and mixed, observables as self-adjoint operators, commutator, [P_i,Q_j], measured values = spectrum, harmonic oscillator).
+- 2026-12-13: written ch09 (states as rays, pure and mixed, observables as self-adjoint operators, commutator, [P_i,Q_j], measured values = spectrum, harmonic oscillator) and ch10 (only probabilities, trace class, measurement postulate tr(rho(E2-E1)), well-definedness, eigenvector case, bounded instruments, expectation value).
 - 2026-12-13: written ch08 (rigged Hilbert spaces: Schwartz space, tempered distributions, delta and plane wave, lift of differential operators, spectrum as point/continuous, generalised eigenvalues of Q and P).
 - 2026-12-13: written ch07 (Stieltjes integral, spectral families with four conditions, general spectral theorem, examples finite dimension and position operator on L2).
 - 2026-12-13: written ch05 (Hilbert spaces: vector space, dual, inner product, Hamel vs Schauder, Hilbert, separable) and ch06 (measurement and self-adjoint operators, adjoint with domains, matrices excursus, Dirac notation polemic, eigenvalues, finite-dimensional spectral theorem); paged build clean for both. Lecture slips flagged in coursenotes (Schauder basis independence, index mix-ups).
