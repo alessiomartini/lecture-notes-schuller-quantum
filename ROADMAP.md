@@ -13,7 +13,7 @@
 - [x] Ch05 TP-2 L05 Hilbert spaces (Hilbert(t)räume)
 - [x] Ch06 TP-2 L06 Spectral theorem (toddler version)
 - [x] Ch07 TP-2 L07 Spectral theorem (general)
-- [ ] Ch08 TP-2 L08 Rigged Hilbert spaces (aufgetakelte Hilberträume)
+- [x] Ch08 TP-2 L08 Rigged Hilbert spaces (aufgetakelte Hilberträume)
 - [ ] Ch09 TP-2 L09 General framework of QM: states and observables
 - [ ] Ch10 TP-2 L10 General framework of QM: best possible prediction of measurement results
 - [ ] Ch11 TP-2 L11 General framework of QM: dynamics at and between measurements
@@ -55,6 +55,7 @@
 ## Decisioni e cose provate
 
 ## Log
+- 2026-12-13: written ch08 (rigged Hilbert spaces: Schwartz space, tempered distributions, delta and plane wave, lift of differential operators, spectrum as point/continuous, generalised eigenvalues of Q and P).
 - 2026-12-13: written ch07 (Stieltjes integral, spectral families with four conditions, general spectral theorem, examples finite dimension and position operator on L2).
 - 2026-12-13: written ch05 (Hilbert spaces: vector space, dual, inner product, Hamel vs Schauder, Hilbert, separable) and ch06 (measurement and self-adjoint operators, adjoint with domains, matrices excursus, Dirac notation polemic, eigenvalues, finite-dimensional spectral theorem); paged build clean for both. Lecture slips flagged in coursenotes (Schauder basis independence, index mix-ups).
 - 2026-12-13: written ch03 (path composition, wave function, Schrödinger equation, A(eps)=sqrt(2 pi i hbar eps/m)) and ch04 (single slit, soft-slit Gaussian, extra broadening hbar^2 t^2/(m^2 b^2), heuristic uncertainty) from the transcripts; paged build clean. Ch04 formula (prefactor, exponent) recomputed because captions were garbled.
