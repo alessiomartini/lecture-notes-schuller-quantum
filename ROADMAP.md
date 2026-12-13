@@ -9,7 +9,7 @@
 - [x] Ch01 TP-2 L01 Experimentum crucis and quantum probabilities
 - [x] Ch02 TP-2 L02 Path integral and elementary amplitudes
 - [x] Ch03 TP-2 L03 Wave functions and the Schrödinger equation
-- [ ] Ch04 TP-2 L04 Single slit and uncertainty relation
+- [x] Ch04 TP-2 L04 Single slit and uncertainty relation
 - [ ] Ch05 TP-2 L05 Hilbert spaces (Hilbert(t)räume)
 - [ ] Ch06 TP-2 L06 Spectral theorem (toddler version)
 - [ ] Ch07 TP-2 L07 Spectral theorem (general)
@@ -55,7 +55,7 @@
 ## Decisioni e cose provate
 
 ## Log
-- 2026-12-13: written ch03 (path composition, wave function, Schrödinger equation with A(eps)=sqrt(2 pi i hbar eps/m)) from the transcript; paged build clean.
+- 2026-12-13: written ch03 (path composition, wave function, Schrödinger equation, A(eps)=sqrt(2 pi i hbar eps/m)) and ch04 (single slit, soft-slit Gaussian, extra broadening hbar^2 t^2/(m^2 b^2), heuristic uncertainty) from the transcripts; paged build clean. Ch04 formula (prefactor, exponent) recomputed because captions were garbled.
 - 2026-12-13: written ch01 (experimentum crucis, amplitudes) and ch02 (path integral, postulate exp(iS/hbar)) from the transcripts; paged build clean for both (Overfull only in the not-yet-written ch12-ch20 stubs, long URLs in the Sources box). Transcript C01 ends at 1:41:39 of 1:49:00.
 - 2026-11-29: tools/whisper*.py imports decode/transcribe from yt-transcripts/whisper_core.py; checked on a 30 s clip (distil-large-v3): output identical to the old script.
 - 2026-11-29: raw captions/whisper output moved here from lecture-notes-schuller-courses (materials/transcripts/raw/C5, C2); transcripts.py now finds them by the csv column n: 32 transcripts (11 TP-2, 21 QT), before 0.
