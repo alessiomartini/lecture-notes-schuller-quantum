@@ -10,7 +10,7 @@
 - [x] Ch02 TP-2 L02 Path integral and elementary amplitudes
 - [x] Ch03 TP-2 L03 Wave functions and the Schrödinger equation
 - [x] Ch04 TP-2 L04 Single slit and uncertainty relation
-- [ ] Ch05 TP-2 L05 Hilbert spaces (Hilbert(t)räume)
+- [x] Ch05 TP-2 L05 Hilbert spaces (Hilbert(t)räume)
 - [ ] Ch06 TP-2 L06 Spectral theorem (toddler version)
 - [ ] Ch07 TP-2 L07 Spectral theorem (general)
 - [ ] Ch08 TP-2 L08 Rigged Hilbert spaces (aufgetakelte Hilberträume)
