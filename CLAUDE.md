@@ -32,7 +32,7 @@ machinery, `build.py`, `scroll.py`. When in doubt, do as that repo does.
 - **QT lectures 1-21 (chapters 21-41) use the FAU.tv English subtitles** (`materials/transcripts/raw/qtNNN-fau.vtt`, preferred over
   YouTube captions by `tools/transcripts.py`; the "This audio is presented by..." jingle lines are dropped; the FAU recordings start late, e.g. lecture 1 at 4:01, so the gap before the first FAU cue is filled from the YouTube captions). `\ts` links to YouTube.
   FAU time + `FAU_OFFSET[n]` (dict in `tools/transcripts.py`) = YouTube time. **Measured only for lecture 1: offset 0** (+-1 s: same sentence
-  at FAU 4:12 / YouTube 4:11, and the final sentence at 2:09:18 in both). Lecture 2 also 0 (+-3 s, checked against the YouTube whisper transcript). Lectures 3-21 are unmeasured, default 0: vtt end vs csv duration differ
+  at FAU 4:12 / YouTube 4:11, and the final sentence at 2:09:18 in both). Lecture 2 also 0 (+-3 s, checked against the YouTube whisper transcript). Lecture 3: 0 (end only: vtt 1:48:29 vs video 1:48:28). Lectures 4-21 are unmeasured, default 0: vtt end vs csv duration differ
   by at most 15 s, except lecture 18 (vtt ends 1:55:26, csv says 1:38:38: check). Measure each one when writing its chapter and fill the dict.
 - Shared topics (Hilbert spaces, spectral theorem, measurement axioms, angular momentum/spin, composite systems, periodic
   potentials) are cross-referenced between the two parts, not merged. Reading for the paper: arXiv:2504.05532.
