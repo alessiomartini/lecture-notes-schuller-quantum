@@ -17,7 +17,7 @@
 - [x] Ch09 TP-2 L09 General framework of QM: states and observables
 - [x] Ch10 TP-2 L10 General framework of QM: best possible prediction of measurement results
 - [x] Ch11 TP-2 L11 General framework of QM: dynamics at and between measurements
-- [ ] Ch12 TP-2 L12 From the experimentum crucis to the general framework of QM (FAU.tv only, no YouTube id)
+- [x] Ch12 TP-2 L12 From the experimentum crucis to the general framework of QM
 - [ ] Ch13 TP-2 L13 Representations with respect to arbitrary observables (FAU.tv only, no YouTube id)
 - [ ] Ch14 TP-2 L14 Symmetries, in particular rotation symmetry and the angular-momentum algebra (FAU.tv only, no YouTube id)
 - [ ] Ch15 TP-2 L15 "Gluing together" quantum systems (FAU.tv only, no YouTube id)
@@ -56,7 +56,7 @@
 - 2026-12-17: TP-2 lectures 11-20 are written from the FAU.tv German subtitles (`raw/NNN-fau.de.vtt`, no hand transcription, no whisper). FAU.tv does not support a start time in the URL (`?t=` and `#t=` tried: the player stays at 0), so `\ts` for lectures without YouTube id links to the clip page (`\tsvideourl`) and the time is only in the tag text.
 
 ## Log
-- 2026-12-17: transcripts from FAU.tv subtitles (tools/transcripts.py, \tsvideourl); completed ch11 from 1:24:30 to the end (projective evolution, collapse, preparation of states).
+- 2026-12-17: transcripts from FAU.tv subtitles (tools/transcripts.py, \tsvideourl); completed ch11 from 1:24:30 to the end (projective evolution, collapse, preparation of states); written ch12 (time-of-flight momentum device, momentum representation as Fourier transform, momentum operator in momentum space).
 - 2026-12-17: written ch11 up to 1:24:30 (Schrödinger equation for rays with proof, explicit time dependence, mixed states, Heisenberg picture, time-evolution operator and its unitarity, start of the projective dynamics); ch12-13 not written (no transcripts).
 - 2026-12-13: written ch09 (states as rays, pure and mixed, observables as self-adjoint operators, commutator, [P_i,Q_j], measured values = spectrum, harmonic oscillator) and ch10 (only probabilities, trace class, measurement postulate tr(rho(E2-E1)), well-definedness, eigenvector case, bounded instruments, expectation value).
 - 2026-12-13: written ch08 (rigged Hilbert spaces: Schwartz space, tempered distributions, delta and plane wave, lift of differential operators, spectrum as point/continuous, generalised eigenvalues of Q and P).
