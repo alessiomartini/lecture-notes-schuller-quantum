@@ -8,7 +8,8 @@ Outputs:
   lecture-notes/videos.tex                      \\tsvideo{C@V}{id} table read by the preamble (\\ts links)
 Chapter numbering: csv row n -> chapter n + offset, video V1. Tutorial rows (kind 'tutorial') are extra videos of
 the chapter of the preceding lecture (V2, V3, ...). Rows without a YouTube id get a \\tsvideourl (FAU.tv clip page, no start time: FAU.tv ignores ?t= and #t=).
-FAU.tv subtitles materials/transcripts/raw/NNN-fau.de.vtt (n = csv row) are preferred over YouTube captions.
+FAU.tv subtitles materials/transcripts/raw/NNN-fau.de.vtt (TP-2) and qtNNN-fau.vtt (QT, English; n = csv row) are
+preferred over YouTube captions. QT: times are shifted by FAU_OFFSET[n] seconds (FAU time + offset = YouTube time) so \\ts links to YouTube.
 Run: python -I -X utf8 tools/transcripts.py
 """
 import csv, re, sys
@@ -25,6 +26,11 @@ MAT = ROOT / 'materials'
 SOURCES = [('videos-C5.csv', 0, 'de', 'C5'), ('videos-C2.csv', 20, 'en', 'C2')]
 
 
+
+# QT lectures (n = csv row of videos-C2.csv): seconds to add to FAU.tv subtitle times to get YouTube times.
+# Measured: n=1 (FAU "I'll mention three" 4:12 vs YouTube 4:11; ends 2:09:18 both) -> 0. Others unmeasured: default 0
+# (vtt end within ~10 s of the YouTube duration), see CLAUDE.md.
+FAU_OFFSET = {}
 
 rows = []  # (chapter, video, lang, csv row, raw folder)
 for name, offset, lang, folder in SOURCES:
@@ -44,7 +50,7 @@ with open(ROOT / 'lecture-notes/videos.tex', 'w', encoding='utf-8') as f:
         elif r['fautv']:
             f.write(f"\\tsvideourl{{{ch}@{v}}}{{{r['fautv']}}} % {r['title']}\n")
 
-def words_vtt(path):
+def words_vtt(path, offset=0):
     """(seconds, word) from a WEBVTT file: every word gets the start of its cue (cues last ~5 s)."""
     t, buf = None, []
     for line in list(open(path, encoding='utf-8')) + ['']:
@@ -52,21 +58,21 @@ def words_vtt(path):
         m = re.match(r'(?:(\d+):)?(\d+):(\d+)\.\d+ -->', line)
         if m:
             t = int(m[1] or 0) * 3600 + int(m[2]) * 60 + int(m[3])
-        elif line and t is not None:
+        elif line and t is not None and not line.startswith('This audio is presented by'):
             buf.append(re.sub(r'<[^>]+>', '', line))
         elif not line and buf:
             for w in ' '.join(buf).split():
-                yield t, w
+                yield t + offset, w
             buf = []
 
 done = []
 for ch, v, lang, r, folder in rows:
     vid = r['youtube']
     n = int(r['n'])
-    fau = MAT / 'transcripts/raw' / f'{n:03d}-fau.de.vtt'
-    if fau.exists() and lang == 'de':
-        src, words = fau, words_vtt(fau)
-        link = r['fautv']
+    fau = MAT / 'transcripts/raw' / (f'{n:03d}-fau.de.vtt' if lang == 'de' else f'qt{n:03d}-fau.vtt')
+    if fau.exists():
+        src, words = fau, words_vtt(fau, FAU_OFFSET.get(n, 0) if lang == 'en' else 0)
+        link = f'https://youtu.be/{vid}' if lang == 'en' and vid else r['fautv']
     elif not vid:
         continue
     else:
