@@ -319,13 +319,16 @@
 %  an unknown video or a non-numeric time prints the tag without link.
 \ExplSyntaxOn
 \cs_new_protected:Npn \tsvideo #1#2 { \tl_const:cx { c__ts_#1_tl } { \tl_to_str:n {#2} } }
+% \tsvideourl{C@V}{URL}: video without YouTube id (FAU.tv): the tag links to the clip page, without time
+% (FAU.tv ignores ?t= and #t=, checked 2026-12-17)
+\cs_new_protected:Npn \tsvideourl #1#2 { \tl_const:cx { c__tsurl_#1_tl } { \tl_to_str:n {#2} } }
 \int_new:N \l__ts_int
 \seq_new:N \l__ts_seq
 \cs_new_protected:Npn \tslink #1#2#3#4
   {
     \tl_if_exist:cTF { c__ts_#1@#2_tl }
       { \regex_match:nnTF { \A\d+(:\d+)*\Z } {#3} { \__ts_href:nnnn {#1} {#2} {#3} {#4} } {#4} }
-      {#4}
+      { \tl_if_exist:cTF { c__tsurl_#1@#2_tl } { \exp_args:Ne \href { \tl_use:c { c__tsurl_#1@#2_tl } } {#4} } {#4} }
   }
 \cs_new_protected:Npn \__ts_href:nnnn #1#2#3#4
   {

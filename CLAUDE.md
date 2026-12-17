@@ -25,8 +25,10 @@ machinery, `build.py`, `scroll.py`. When in doubt, do as that repo does.
   `\ts{C}{1}{m:ss}` with C = chapter number. `materials/videos-C5.csv` and `videos-C2.csv` are the inventories; `videos.tex` is generated.
 - **Language**: German lectures are written in English; the first occurrence of a term keeps the German in parentheses,
   e.g. "phase space (Phasenraum)".
-- **TP-2 lectures 12-20 have no YouTube id** (FAU.tv only): they are left out of `videos.tex`, so `\ts` prints their tags
-  without a link. Their links must go to FAU.tv (URLs in `materials/videos-C5.csv`); to be solved when writing those chapters.
+- **TP-2 lectures 11-20 use the FAU.tv German subtitles** (`materials/transcripts/raw/NNN-fau.de.vtt`, preferred over YouTube
+  captions by `tools/transcripts.py`). Lectures 12-20 have no YouTube id: `videos.tex` has `\tsvideourl{C@1}{FAU.tv clip URL}`
+  and `\ts`/`\seg` link to the clip page **without a start time** (FAU.tv ignores `?t=` and `#t=`, checked); the time is in the tag
+  text, and the FAU.tv page has a clickable transcript. Lecture 11: times of YouTube and FAU agree up to 1:24:30.
 - Shared topics (Hilbert spaces, spectral theorem, measurement axioms, angular momentum/spin, composite systems, periodic
   potentials) are cross-referenced between the two parts, not merged. Reading for the paper: arXiv:2504.05532.
 

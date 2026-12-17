@@ -7,10 +7,11 @@ Outputs:
   materials/transcripts/CXX-VYY.txt             one line per ~20 s, '[m:ss] text' (C = chapter number, V = video in the chapter)
   lecture-notes/videos.tex                      \\tsvideo{C@V}{id} table read by the preamble (\\ts links)
 Chapter numbering: csv row n -> chapter n + offset, video V1. Tutorial rows (kind 'tutorial') are extra videos of
-the chapter of the preceding lecture (V2, V3, ...). Rows without a YouTube id are skipped (see CLAUDE.md).
+the chapter of the preceding lecture (V2, V3, ...). Rows without a YouTube id get a \\tsvideourl (FAU.tv clip page, no start time: FAU.tv ignores ?t= and #t=).
+FAU.tv subtitles materials/transcripts/raw/NNN-fau.de.vtt (n = csv row) are preferred over YouTube captions.
 Run: python -I -X utf8 tools/transcripts.py
 """
-import csv, sys
+import csv, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -40,19 +41,43 @@ with open(ROOT / 'lecture-notes/videos.tex', 'w', encoding='utf-8') as f:
     for ch, v, lang, r, folder in rows:
         if r['youtube']:
             f.write(f"\\tsvideo{{{ch}@{v}}}{{{r['youtube']}}} % {r['title']}\n")
+        elif r['fautv']:
+            f.write(f"\\tsvideourl{{{ch}@{v}}}{{{r['fautv']}}} % {r['title']}\n")
+
+def words_vtt(path):
+    """(seconds, word) from a WEBVTT file: every word gets the start of its cue (cues last ~5 s)."""
+    t, buf = None, []
+    for line in list(open(path, encoding='utf-8')) + ['']:
+        line = line.strip()
+        m = re.match(r'(?:(\d+):)?(\d+):(\d+)\.\d+ -->', line)
+        if m:
+            t = int(m[1] or 0) * 3600 + int(m[2]) * 60 + int(m[3])
+        elif line and t is not None:
+            buf.append(re.sub(r'<[^>]+>', '', line))
+        elif not line and buf:
+            for w in ' '.join(buf).split():
+                yield t, w
+            buf = []
 
 done = []
 for ch, v, lang, r, folder in rows:
     vid = r['youtube']
-    if not vid:
-        continue
     n = int(r['n'])
-    src, words = find_raw([MAT / 'transcripts/raw' / folder], (f'{n:03d}-{vid}.{lang}-orig.json3',),
+    fau = MAT / 'transcripts/raw' / f'{n:03d}-fau.de.vtt'
+    if fau.exists() and lang == 'de':
+        src, words = fau, words_vtt(fau)
+        link = r['fautv']
+    elif not vid:
+        continue
+    else:
+        link = f'https://youtu.be/{vid}'
+        src, words = None, None
+    if not src: src, words = find_raw([MAT / 'transcripts/raw' / folder], (f'{n:03d}-{vid}.{lang}-orig.json3',),
                           f'{n:03d}-{vid}.whisper.txt')
     if not src:
         continue
     write_transcript(MAT / f'transcripts/C{ch:02d}-V{v:02d}.txt',
-                     f"Chapter {ch} video {v}: {r['title']} | https://youtu.be/{vid} | {r['duration']} | "
+                     f"Chapter {ch} video {v}: {r['title']} | {link} | {r['duration']} | "
                      f"lecturer: {r['lecturer']} | source: {src.name}", words)
     done.append(f'C{ch:02d}-V{v:02d}')
 print(f'{len(rows)} videos in the csv files, transcripts for {done}')
