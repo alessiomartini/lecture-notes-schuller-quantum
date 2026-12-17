@@ -73,6 +73,11 @@ for ch, v, lang, r, folder in rows:
     if fau.exists():
         src, words = fau, words_vtt(fau, FAU_OFFSET.get(n, 0) if lang == 'en' else 0)
         link = f'https://youtu.be/{vid}' if lang == 'en' and vid else r['fautv']
+        if lang == 'en' and vid:  # FAU.tv recordings may start late (lecture 1: first words at 4:01): fill the gap from YouTube
+            ysrc, yw = find_raw([MAT / 'transcripts/raw' / folder], (f'{n:03d}-{vid}.{lang}-orig.json3',), f'{n:03d}-{vid}.whisper.txt')
+            words = list(words)
+            if ysrc and words:
+                words = [(t, w) for t, w in yw if t < words[0][0] - 1] + words
     elif not vid:
         continue
     else:
