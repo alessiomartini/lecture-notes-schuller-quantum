@@ -44,7 +44,7 @@
 - [x] Ch34 QT L14 Composite systems
 - [x] Ch35 QT L15 Total spin of composite system
 - [x] Ch36 QT L16 Quantum Harmonic Oscillator
-- [x] Ch37 QT L17 Quantum Harmonic Oscillator (content: measurements, axioms 3 and 5)
+- [x] Ch37 QT L17 Measurements, pure and mixed states (inventory title "Quantum Harmonic Oscillator" repeats L16)
 - [ ] Ch38 QT L18 The Fourier Operator
 - [ ] Ch39 QT L19 The Schrodinger Operator
 - [ ] Ch40 QT L20 Periodic potentials
