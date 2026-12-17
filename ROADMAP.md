@@ -16,7 +16,7 @@
 - [x] Ch08 TP-2 L08 Rigged Hilbert spaces (aufgetakelte Hilberträume)
 - [x] Ch09 TP-2 L09 General framework of QM: states and observables
 - [x] Ch10 TP-2 L10 General framework of QM: best possible prediction of measurement results
-- [ ] Ch11 TP-2 L11 General framework of QM: dynamics at and between measurements
+- [ ] Ch11 TP-2 L11 General framework of QM: dynamics at and between measurements (written up to 1:24:30; the captions end there, the projective evolution after the measurement is missing: needs the audio, local whisper)
 - [ ] Ch12 TP-2 L12 From the experimentum crucis to the general framework of QM (FAU.tv only, no YouTube id)
 - [ ] Ch13 TP-2 L13 Representations with respect to arbitrary observables (FAU.tv only, no YouTube id)
 - [ ] Ch14 TP-2 L14 Symmetries, in particular rotation symmetry and the angular-momentum algebra (FAU.tv only, no YouTube id)
@@ -53,8 +53,10 @@
 ## Idee
 
 ## Decisioni e cose provate
+- 2026-12-17: ch12 and ch13 skipped: no transcript (FAU.tv only, no YouTube captions) and Alessio does not want hand transcription; to do with local whisper (tools/whisper*.py) when allowed. Ch11: YouTube captions end at 1:24:30 of 1:48:48 (re-downloaded, same file), so the second half of the projective dynamics is missing; ch11 is committed as partial, with a coursenote at the end. The FAU.tv link support for \ts (preamble.tex) is still to do when writing ch12-ch20.
 
 ## Log
+- 2026-12-17: written ch11 up to 1:24:30 (Schrödinger equation for rays with proof, explicit time dependence, mixed states, Heisenberg picture, time-evolution operator and its unitarity, start of the projective dynamics); ch12-13 not written (no transcripts).
 - 2026-12-13: written ch09 (states as rays, pure and mixed, observables as self-adjoint operators, commutator, [P_i,Q_j], measured values = spectrum, harmonic oscillator) and ch10 (only probabilities, trace class, measurement postulate tr(rho(E2-E1)), well-definedness, eigenvector case, bounded instruments, expectation value).
 - 2026-12-13: written ch08 (rigged Hilbert spaces: Schwartz space, tempered distributions, delta and plane wave, lift of differential operators, spectrum as point/continuous, generalised eigenvalues of Q and P).
 - 2026-12-13: written ch07 (Stieltjes integral, spectral families with four conditions, general spectral theorem, examples finite dimension and position operator on L2).
