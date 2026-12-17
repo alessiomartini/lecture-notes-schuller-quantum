@@ -13,7 +13,7 @@
 \end{tabularx}
 
 \smallskip
-\textbf{Transcript} \file{materials/transcripts/C27-V01.txt} (English; FAU.tv subtitles, the blackboard is not visible, so formulas are reconstructed from what is said). The lecturer is Schuller. The time links go to the YouTube recording. FAU and YouTube times: the FAU subtitles end at 1:42:16 (last words ``okay, thank you'' at 1:42:09) and the inventory gives 1:42:29 for the video, a difference of 13 s at the end only (silence after the lecture is plausible); no YouTube transcript is available locally, so the offset is taken as 0 and times may be off by a few seconds [?]. The subtitles \emph{begin in the middle of a sentence} (the proof of \cref{prop:sa-kernel}): the opening part of the lecture is not in the transcript, so the first minutes are reconstructed [?].
+\textbf{Transcript} \file{materials/transcripts/C27-V01.txt} (English; FAU.tv subtitles, the blackboard is not visible, so formulas are reconstructed from what is said). The lecturer is Schuller. The time links go to the YouTube recording. FAU and YouTube times: the FAU subtitles end at 1:42:16 (last words ``okay, thank you'' at 1:42:09) and the inventory gives 1:42:29 for the video, a difference of 13 s at the end only (silence after the lecture is plausible); the YouTube whisper transcript (\file{007-22P_hcZID8w.whisper.txt}) puts the same first sentence at 0:18 and the next cues 0--3 s later than FAU, so the offset is taken as 0 (end only: 13 s). Both sources \emph{begin in the middle of a sentence} (the proof of \cref{prop:sa-kernel}): the first minutes of the lecture are missing from the available subtitles and from the recording as transcribed.
 \end{sources}
 
 \begin{reading}[Where this lecture sits in the other notes]
@@ -23,16 +23,18 @@ The adjoint operator with its domain $D_{A^\dagger}$ and the definition of self-
 % ==================================================================
 \section{The adjoint: kernel, range and extensions}\label{sec:sa-adjoint}
 
-\ts{27}{1}{0:00} The recording starts in the middle of the proof of a statement about the adjoint of a densely defined operator $A$ (convention of \cref{ch:c06}: $D_{A^*}$ is the set of all $\psi\in\mathcal H$ for which there is an $\eta\in\mathcal H$ with $\langle\psi,A\alpha\rangle=\langle\eta,\alpha\rangle$ for all $\alpha\in D_A$, and $A^*\psi:=\eta$).
+\begin{coursenote}[Missing opening]
+The available subtitles (FAU.tv and the YouTube whisper transcript) start in the middle of a sentence, in the proof of the next proposition; everything before is missing, so nothing of the first minutes is written here. The statement of the proposition is not in the subtitles: it is written from the fragment and from its later use (\cref{sec:sa-star-free}) and is \emph{not said in class}. Convention of \cref{ch:c06}: $D_{A^*}$ is the set of all $\psi\in\mathcal H$ for which there is an $\eta\in\mathcal H$ with $\langle\psi,A\alpha\rangle=\langle\eta,\alpha\rangle$ for all $\alpha\in D_A$, and $A^*\psi:=\eta$.
+\end{coursenote}
 
-\begin{proposition}[Kernel of the adjoint and range]\label{prop:sa-kernel}
+\begin{proposition}[Kernel of the adjoint and range (statement not in the subtitles)]\label{prop:sa-kernel}
 For a densely defined operator $A$,
 \[
   \ker A^*=(\ran A)^\perp .
 \]
 \end{proposition}
 \begin{proof}
-(The first half is cut off in the subtitles; reconstructed from the fragment and from the use of the statement later, \cref{sec:sa-star-free} [?].) Let $\psi\in\ker A^*$. Then $\langle\psi,A\alpha\rangle=\langle A^*\psi,\alpha\rangle=0$ for all $\alpha\in D_A$ \ts{27}{1}{0:22}. This is exactly the condition for $\psi$ to lie in the orthogonal complement of the range of $A$ \ts{27}{1}{0:45}. Conversely, if $\psi\in(\ran A)^\perp$ then $\langle\psi,A\alpha\rangle=0=\langle 0,\alpha\rangle$ for all $\alpha\in D_A$, so $\psi\in D_{A^*}$ with $\eta=0$, i.e.\ $A^*\psi=0$ (``equivalent'').
+\ts{27}{1}{0:00} (Only the end of the proof is in the subtitles.) We have that for all $\alpha\in D_A$ one gets $\langle\psi,A\alpha\rangle=0$ \ts{27}{1}{0:22}. This is exactly the condition for $\psi$ to lie in the orthogonal complement of the range of $A$ \ts{27}{1}{0:45}; this is equivalent to $\psi$ lying in $(\ran A)^\perp$, because the inner product with every $A\alpha$ is zero. (The converse direction is not in the subtitles; not said in class: if $\psi\in(\ran A)^\perp$ then $\langle\psi,A\alpha\rangle=0=\langle 0,\alpha\rangle$ for all $\alpha\in D_A$, so $\psi\in D_{A^*}$ with $\eta=0$.)
 \end{proof}
 
 ``This is very useful''; mind that it has nothing to do with self-adjoint operators: for any densely defined operator the adjoint can be built and this holds \ts{27}{1}{1:05}. Another proposition ``which we are going to make heavy use of and which you really have to memorize, actually all the relations from today'' \ts{27}{1}{1:25}.
