@@ -2,7 +2,8 @@
 
 @~/.claude/templates/lecture-notes/RULES.md
 Setup copied from `../lecture-notes-schuller-geometric-anatomy` (which copies Brunton/Mehrling): same preamble
-machinery, `build.py`, `scroll.py`. When in doubt, do as that repo does.
+machinery, `build.py`. When in doubt, do as that repo does.
+Layout (since 2026-12-22): A4, one column, everything in the text; `coursenote` and `history` become PDF comments (plain text in a popup: keep them short, no essential formulas).
 
 ## Sources and how to use them
 - The repo is **public**. `materials/` (transcripts, audio, PDFs, notes by others) is gitignored: check

@@ -19,13 +19,21 @@
   Part I: \emph{Theoretische Quantenmechanik} (TP-2, 20 lectures, German, winter semester 2014/15)\\Part II: \emph{Lectures on Quantum Theory} (21 lectures, English, summer semester 2015)\par}
   \vspace{2cm}
   {\large Personal study notes of Alessio Martini\par}
+  \vspace{0.3cm}
+  \InputIfFileExists{build/version.tex}{}{\def\notesversion{?}\def\notesdate{\today}}%
+  {\normalsize Version \notesversion, \notesdate\par}
   \vfill
-  \begin{minipage}{0.85\textwidth}\small
+  \begin{minipage}{0.9\textwidth}\small\raggedright
     These notes are a personal, non-commercial study aid derived from the recorded lectures by Frederic P.~Schuller
     (YouTube and \url{https://www.fau.tv/series/theoretische-physik-2-theoretische-quantenmechanik-tp-2-w14} and \url{https://www.fau.tv/series/lectures-on-quantum-theory-elite-graduate-programme-2015-measurements-s15}).
-    Lecture content is paraphrased from the (automatic) transcripts of the videos, not transcribed;
-    the blackboard notation is reconstructed from what is said, and doubtful points are marked~[?].
-    Any mistakes are mine. All rights on the original lectures belong to their authors.
+    \emph{How they were made.} The source is the lectures themselves: their YouTube captions or, where
+    there were none, transcripts made locally with the Whisper speech-recognition model (faster-whisper,
+    \texttt{distil-large-v3}). From these transcripts the notes were written chapter by chapter, one per
+    lecture, with Claude Code (Anthropic): chapters drafted by Claude Sonnet~5.5 agents, planning, checks
+    and corrections by Claude Opus~5.5, under written rules: paraphrase, never invent; every point linked
+    to the second of the video it comes from; blackboard notation reconstructed from what is said;
+    doubtful points marked~[?]; additions marked ``not said in class''. The German lectures of Part~I are written up in English. Not reviewed by
+    the lecturer: mistakes are possible. All rights on the original lectures belong to their authors.
   \end{minipage}
   \vspace{1cm}
 \end{titlepage}
@@ -38,7 +46,7 @@ There is one chapter per lecture, and the sections of a chapter follow the lectu
 Schuller presents them. Every chapter opens with a \textbf{Sources} box (the video, its length, what it
 contains) and a \textbf{Reading} box pointing to the matching chapters of the other Schuller notes sets.
 Definitions, theorems and proofs are written as on his blackboard; everything else he says (motivation,
-remarks, digressions, jokes with a point) is kept, the side remarks in the right column.
+remarks, digressions, jokes with a point) is kept, the side remarks as PDF comments in the margin.
 
 \paragraph{Boxes.}
 \begin{itemize}
@@ -52,11 +60,14 @@ remarks, digressions, jokes with a point) is kept, the side remarks in the right
         skipped on a first reading.
 \end{itemize}
 
-\paragraph{The right column.} The page is laid out for a screen: the text is always on the left and a
-column on the right holds \textcolor{intcol}{\textbf{examples}}, \textcolor{thmcol}{\textbf{proofs}},
-\textcolor{srccol}{\textbf{course notes}}, \textcolor{histcol}{\textbf{history}} boxes and
-\textcolor{histcol}{\textbf{asides}}, your \textcolor{notecol!80!black}{\textbf{notes}} with their
+\paragraph{Note boxes.} Everything is in the text, right after the paragraph it belongs to:
+\textcolor{intcol}{\textbf{examples}} and \textcolor{thmcol}{\textbf{proofs}} (boxed like the theorems),
+\textcolor{srccol}{\textbf{asides}}, your \textcolor{notecol!80!black}{\textbf{notes}} with their
 \textcolor{anscol}{\textbf{answers}}, and \textcolor{exercol}{\textbf{feedback}} on your solutions.
+\textcolor{cnotecol}{\textbf{Course notes}} (grey) and \textcolor{histcol}{\textbf{history}} (brown) are
+PDF comments: an icon in the right margin, level with their paragraph; click it, or open the comments
+pane of the viewer. They hold plain text only (formulas as \LaTeX\ source, timestamps as [L4 @ 3:10]
+without link) and are not printed.
 
 \paragraph{Video timestamps.} A tag such as \ts{1}{1}{28:22}\ means: lecture~1, at minute 28:22 of the
 video. Every tag is a link to the YouTube video at that second.
@@ -64,7 +75,7 @@ video. Every tag is a link to the YouTube video at that second.
 \paragraph{Two courses.} Chapters 1--20 follow the German course TP-2 (written in English; the first occurrence of a term keeps the German in parentheses, e.g.\ phase space (Phasenraum)), chapters 21--41 follow the English course \emph{Lectures on Quantum Theory}. Topics that appear in both are cross-referenced, not merged.
 
 \paragraph{Your annotations.} While reading, write directly in the chapter files. The macro
-\verb|\note{...}| prints a comment in the right column next to the text where it is written. Requests
+\verb|\note{...}| prints a comment in a yellow box right after the paragraph where it is written. Requests
 about the notes themselves are collected in the chapter \emph{Requests about these notes}.
 
 \flushside

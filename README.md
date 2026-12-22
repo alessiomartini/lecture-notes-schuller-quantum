@@ -9,7 +9,7 @@ one chapter per lecture, every point linked to the second of the video where it 
 - **Part II (ch. 21-41)**: *Lectures on Quantum Theory* (SS 2015, English, 21 lectures, maths first: Banach spaces, measure theory,
   self-adjoint operators, Stone, Fourier operator, perturbation theory). [YouTube playlist](https://www.youtube.com/playlist?list=PLPH7f_7ZlzxQVx5jRjbfRGEzWY_upS5K6),
   [FAU.tv](https://www.fau.tv/series/lectures-on-quantum-theory-elite-graduate-programme-2015-measurements-s15).
-- Build: `cd lecture-notes && python build.py all` (latexmk + scroll book `build/book.pdf`).
+- Build: `cd lecture-notes && python build.py all` (latexmk, A4 book `build/book.pdf`).
 - Transcripts: `python -I -X utf8 tools/transcripts.py` turns YouTube captions or whisper output in
   `materials/transcripts/raw/` into `materials/transcripts/CXX-VYY.txt` (C = chapter, V = video of the chapter);
   `tools/whisper.py` transcribes lectures without captions. `materials/` is gitignored (third-party material, never committed).
