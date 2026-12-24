@@ -17,7 +17,7 @@
 
 \begin{reading}[Where this lecture sits in the other notes]
 The lecture continues \cref{ch:c09} (states as rays, observables as self-adjoint operators) and \cref{ch:c10} (the measurement postulate, the probabilities). The Schr\"odinger equation for the wave functions was derived from the path integral in \cref{ch:c03} (\cref{thm:wf-schr}, \cref{eq:wf-schr}), and the interfering versus exclusive alternatives in \cref{ch:c02}. The function $f(A)$ of a self-adjoint operator uses the spectral theorem (\cref{ch:c06}--\cref{ch:c07}, \cref{def:sg-schar}, \cref{thm:sg-spec}). The next lecture is \cref{ch:c12}.
-In Part II the axioms are in QT lecture 1 (\cref{ch:c21}), Stone's theorem (the converse: every strongly continuous unitary group has a self-adjoint generator) in QT lecture 12 (\cref{ch:c32}), both [check later].
+In Part II the axioms are in QT lecture 1 (\cref{ch:c21}), Stone's theorem (the converse: every strongly continuous unitary group has a self-adjoint generator) in QT lecture 12 (\cref{ch:c32}).
 \end{reading}
 
 % ==================================================================
@@ -46,7 +46,7 @@ What do we know? As long as no measurement takes place we derived from the path 
 \begin{equation}\label{eq:dy-schr}
   i\hbar\,\dot\psi(t)=H\,\psi(t),
 \end{equation}
-which came, in the end, from the $\mathrm e^{\frac i\hbar S}$ in the path integral (\cref{thm:wf-schr}). The wave function was originally a function of the position; it was then extended to a family of wave functions depending also on the time, so one can differentiate with respect to time and evaluate at $t$ \ts{11}{1}{6:07}. Here one abstracts a little, since we are in the general framework: $\psi$ is just a map $\R\to\mathcal H$; once the time is inserted one has an \emph{element of the state space} $\mathcal H$, e.g.\ of $L^2(\R^3)$, a square-integrable wave function, which of course also depends on $x$; but abstractly it is an element of a Hilbert space \ts{11}{1}{6:50}. Does $H$ act on $\psi$ or on $\psi(t)$? On $\psi(t)$: only after inserting $t$ does one have a Hilbert-space element on which the Hamiltonian can act \ts{11}{1}{7:52}. One must solve this equation, perhaps with the initial condition of the initial state, and sees what happens after a time $t$.
+which came, in the end, from the $\mathrm e^{\frac i\hbar S}$ in the path integral (\cref{thm:wf-schr}). The wave function was originally a function of the position; it was then extended to a family of wave functions depending also on the time, so one can differentiate with respect to time and evaluate at $t$ \ts{11}{1}{6:07}. Here one abstracts a little, since we are in the general framework: $\psi$ is just a map $\R\to\mathcal H$; once the time is inserted one has an \emph{element of the Hilbert space} $\mathcal H$ (in class: ``state space), e.g.\ of $L^2(\R^3)$, a square-integrable wave function, which of course also depends on $x$; but abstractly it is an element of a Hilbert space \ts{11}{1}{6:50}. Does $H$ act on $\psi$ or on $\psi(t)$? On $\psi(t)$: only after inserting $t$ does one have a Hilbert-space element on which the Hamiltonian can act \ts{11}{1}{7:52}. One must solve this equation, perhaps with the initial condition of the initial state, and sees what happens after a time $t$.
 
 \begin{remark}[Where the Hamiltonian comes from: path-integral quantisation (as said in class)]\label{rem:dy-hamiltonian}
 Last time the harmonic oscillator was taken with $H$ from the classical expression by inserting the operators for position and momentum (the correspondence principle, as one may call it, \cref{rem:fw-ordering}). But the equation was \emph{derived}, from the path integral with the classical action put on the right-hand side, and for the free particle one found something like $-\hbar^2\Delta/2m$ \ts{11}{1}{8:34}. One can do this for every classical action, starting the path integral with the action of another classical system, and each time a definite Hamiltonian comes out; this is the \emph{Hamiltonian obtained by path-integral quantisation} (Pfadintegralquantisierung). As said last time, finding the Hamiltonian of a quantum system is more an art than a science: there is no rule leading uniquely from classical to quantum theory. But here, deriving the equation from the path integral, one obtains a unique operator \ts{11}{1}{9:15}. Any other so-called quantisation method might deviate from it, perhaps not in the zeroth order of $\hbar$ but in the order $\hbar$ or higher; ``which is the right quantisation method? If you find out, you are a made man or a made woman'' \ts{11}{1}{9:56}. So there is an ambiguity, and what one can say at the present state, ``and perhaps it remains so for ever, perhaps this is the real wisdom'', is: one must \emph{model} the quantum system, and not hope to derive it from the classical one; and then one has to write it down directly anyway \ts{11}{1}{10:18}. The Hamiltonian is, then, simply the self-adjoint operator obtained in this way from the path integral, and it is given the interpretation of the \emph{total energy} of the system, as in classical mechanics \ts{11}{1}{10:58}.
@@ -86,7 +86,7 @@ all evaluated at $t$ (``this the physicist writes thoughtlessly; but one must ar
 \[
   \dot N=\frac i\hbar\,(H\psi,\psi)-\frac i\hbar\,(\psi,H\psi)=0,
 \]
-since $H$ is self-adjoint and may be moved to the other slot; ``there stands twice the same expression, once with a plus and once with a minus'' \ts{11}{1}{25:42}. So the term coming from the derivative of the denominator drops out entirely. This is the time derivative of the inner product of a state with itself: although the state evolves, the resulting probability distribution does \emph{not} evolve; it stays the same \ts{11}{1}{26:46}.
+since $H$ is self-adjoint and may be moved to the other slot; ``there stands twice the same expression, once with a plus and once with a minus'' \ts{11}{1}{25:42}. So the term coming from the derivative of the denominator drops out entirely. This is the time derivative of the inner product of a state with itself: although the state evolves, the \emph{total} probability does \emph{not} evolve; it stays the same [the distribution of a single observable does in general change, unless the observable commutes with $H$] \ts{11}{1}{26:46}.
 
 \emph{Step 3 (the left side).} What remains:
 \[
@@ -210,11 +210,11 @@ In classical mechanics there is something very similar: there too one can expone
 What remains to show is that $U$ is a so-called unitary operator, and this is why one speaks of \emph{unitary} time evolution \ts{11}{1}{1:09:59}.
 
 \begin{definition}[Unitary]\label{def:dy-unitary}
-A map $U$ is \textbf{unitary} if it preserves the inner product on its domain: $\bigl(U\alpha,U\beta\bigr)=(\alpha,\beta)$ for all $\alpha,\beta$ in the domain (``just terminology, a very useful terminology, which one can remember'') \ts{11}{1}{1:10:41}.
+A linear map $U\colon\mathcal H\to\mathcal H$ is \textbf{unitary} if it is surjective [not said in class: without this it is only an \emph{isometry}, like the right shift on $\ell^2$] and preserves the inner product on its domain: $\bigl(U\alpha,U\beta\bigr)=(\alpha,\beta)$ for all $\alpha,\beta$ in the domain (``just terminology, a very useful terminology, which one can remember'') \ts{11}{1}{1:10:41}.
 \end{definition}
 
 \begin{proposition}[$U(t,t_0)$ is unitary for every pair $t,t_0$]\label{prop:dy-unitary}
-For $\alpha,\beta$ in the domain of $H$ (the domain of the time-evolution operator),
+For $\alpha,\beta$ in the domain of $H$ [and then, since $U$ is bounded, for all $\alpha,\beta\in\mathcal H$: the function $e^{-i\lambda(t-t_0)/\hbar}$ has modulus $1$],
 \[
   \bigl(U(t,t_0)\alpha,\,U(t,t_0)\beta\bigr)=(\alpha,\beta).
 \]
@@ -224,7 +224,7 @@ Insert: $\bigl(\mathrm e^{-\frac i\hbar(t-t_0)H}\alpha,\ \mathrm e^{-\frac i\hba
 \[
   \bigl(U\alpha,U\beta\bigr)=\bigl(\alpha,\ \mathrm e^{+\frac i\hbar(t-t_0)H}\,\mathrm e^{-\frac i\hbar(t-t_0)H}\,\beta\bigr).
 \]
-Again there are two exponentials in a row. In general, for operators $A,B$, one cannot combine them into $\mathrm e^{A+B}$, unless the operators commute; but $H$ with a scalar in front and $H$ with a scalar in front \emph{do} commute (the fact that an operator commutes with itself; ``if you want to look it up, the Baker--Campbell--Hausdorff formula'') \ts{11}{1}{1:13:07}. So they combine into one exponential, $\mathrm e^{0\cdot H}$ because of the plus and the minus, and $\mathrm e^{0}$ is the identity: $(\alpha,\beta)$ \ts{11}{1}{1:13:48}. One can push such an $\alpha$ and such a $\beta$ forward with the same time-evolution map, and one gets only $(\alpha,\beta)$ again: this is nothing else than the statement that the map is unitary, by definition.
+Again there are two exponentials in a row. In general, for operators $A,B$, one cannot combine them into $\mathrm e^{A+B}$, unless the operators commute; but $H$ with a scalar in front and $H$ with a scalar in front \emph{do} commute (the fact that an operator commutes with itself; ``if you want to look it up, the Baker--Campbell--Hausdorff formula'') \ts{11}{1}{1:13:07}. So they combine into one exponential, $\mathrm e^{0\cdot H}$ because of the plus and the minus, and $\mathrm e^{0}$ is the identity: $(\alpha,\beta)$ \ts{11}{1}{1:13:48}. One can push such an $\alpha$ and such a $\beta$ forward with the same time-evolution map, and one gets only $(\alpha,\beta)$ again: this is nothing else than the statement that the map is unitary, by definition. [Surjectivity, not mentioned in class: by the same computation $U(t,t_0)\,U(t_0,t)=\mathrm{id}$.]
 \end{proof}
 \begin{coursenote}[A forgotten $H$]\label{cn:dy-forgot}
 A student points out that in the first line of the proof the $H$ was forgotten in the exponent; Schuller: ``I forgot it, thank you.'' It is corrected above. This only explains the terminology \ts{11}{1}{1:14:08}.

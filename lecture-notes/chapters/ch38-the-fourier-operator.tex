@@ -152,8 +152,8 @@ Have you seen a behaviour like this where a pair $(q,p)$ is mapped to a pair $(p
 \begin{coursenote}[Check of the signs (not said in class)]
 With $|\gamma|=1$, $\gamma=e_k$, (a) says $\mathcal FP_k=Q_k\mathcal F$, (b) says $\mathcal FQ_k=\mathrm i\partial_k\mathcal F=-P_k\mathcal F$ (as $P_k=-\mathrm i\partial_k$ with $\hbar=1$). So conjugated by $\mathcal F$ one has $P_k\mapsto Q_k$, $Q_k\mapsto-P_k$, i.e.\ $(q,p)\mapsto(-p,q)$, which is the second form the lecturer says.
 \end{coursenote}
-
-\noindent\textbf{Proof.} \ts{38}{1}{34:24} It suffices to do the first claim for $|\gamma|=1$, in the $k$-th direction; repeating the argument gives the general case (induction on $|\gamma|$) \ts{38}{1}{34:49}. Evaluate at $p$:
+\begin{proof}
+\ts{38}{1}{34:24} It suffices to do the first claim for $|\gamma|=1$, in the $k$-th direction; repeating the argument gives the general case (induction on $|\gamma|$) \ts{38}{1}{34:49}. Evaluate at $p$:
 \[
   \mathcal F\bigl(-\mathrm i\,\partial_kf\bigr)(p)=\frac1{(2\pi)^{d/2}}\int_{\R^d}\dd^dx\ \mathrm e^{-\mathrm ip\cdot x}\,(-\mathrm i)\,(\partial_kf)(x).
 \]
@@ -171,7 +171,8 @@ Now the trick: $\partial_{p_k}\mathrm e^{-\mathrm ip\cdot x}=-\mathrm i\,x_k\,\m
 \[
   \mathcal F\bigl(x\mapsto x_kf(x)\bigr)(p)=\mathrm i\,\partial_{p_k}\frac1{(2\pi)^{d/2}}\int\dd^dx\ \mathrm e^{-\mathrm ip\cdot x}f(x)=\mathrm i\,\partial_k(\mathcal Ff)(p),
 \]
-where the derivative is performed first and only afterwards one evaluates at $p$, ``of course, it's a derivative'' \ts{38}{1}{42:36}. By induction the general result follows, and the claims (a) and (b) are proved \ts{38}{1}{42:56}. $\hfill\square$
+where the derivative is performed first and only afterwards one evaluates at $p$, ``of course, it's a derivative'' \ts{38}{1}{42:36}. By induction the general result follows, and the claims (a) and (b) are proved \ts{38}{1}{42:56}.
+\end{proof}
 
 \begin{coursenote}[Derivatives of maps and not of function values (as said in class)]\label{cn:fo-prime}
 While writing $\partial_{p_k}\mathrm e^{-\mathrm ip\cdot x}$ the lecturer remarks that this again looks as if $p$ lived in another space; ``everybody knows what you mean, and please do it if you can't avoid it'', but a derivative can act on a function, not on a function value: ``it's $f'(x)$, not $f(x)'$''. Much clearer: the derivative in the $k$-th direction of the map $p\mapsto\mathrm e^{-\mathrm ip\cdot x}$, in which $x$ is a constant \ts{38}{1}{40:40}. ``This is kind of high school, bad high school notation'' \ts{38}{1}{41:01}. The same point as in \cref{rem:fo-values} and \cref{rem:fo-hat}.
@@ -194,7 +195,7 @@ Let $f\in\mathcal S(\R^d)$.
 \end{enumerate}
 \end{proposition}
 
-\ts{38}{1}{44:24} (a): one shifts the function by an amount $a$, then takes the Fourier transform of the function defined by those function values: it is the Fourier transform of the unshifted function, times the factor $\mathrm e^{\mathrm iap}$; ``a shift translates into a phase'' (``you saw that before, right? find out where'') \ts{38}{1}{44:49}. (The lecture writes the one-dimensional case $\mathrm e^{\mathrm iap}$.) (b): one shrinks the function on the $x$ axis by the factor $\lambda$, then takes the Fourier transform; careful, it is not the transform of $f(x/\lambda)$: ``no, hang on, that's not true: it's the Fourier transform of $f$, but with the $p$ divided by $\lambda$ \ts{38}{1}{45:41}. That means, if $\lambda$ is $20$, the function $f(\lambda x)$ is shrunk along the $x$ axis, and the Fourier transform of it is spread by the inverse factor along the $p$ axis'': \emph{shrinking in position space makes expansion in momentum space}, the physicist says \ts{38}{1}{46:04}. There is a correction factor, $1/\lambda$ to the power of the dimension, a numerical factor: at the same time, if $\lambda>1$, the transform is lowered in height so as to preserve the area under the function, or rather the square-integral, which is preserved. ``It's called Parseval's identity, and that will be instrumental later today'' (\cref{thm:fo-parseval}) \ts{38}{1}{46:33}.
+\ts{38}{1}{44:24} (a): one shifts the function by an amount $a$, then takes the Fourier transform of the function defined by those function values: it is the Fourier transform of the unshifted function, times the factor $\mathrm e^{\mathrm iap}$; ``a shift translates into a phase'' (``you saw that before, right? find out where'') \ts{38}{1}{44:49}. (The lecture writes the one-dimensional case $\mathrm e^{\mathrm iap}$.) (b): one shrinks the function on the $x$ axis by the factor $\lambda$, then takes the Fourier transform; careful, it is not the transform of $f(x/\lambda)$: ``no, hang on, that's not true: it's the Fourier transform of $f$, but with the $p$ divided by $\lambda$ \ts{38}{1}{45:41}. That means, if $\lambda$ is $20$, the function $f(\lambda x)$ is shrunk along the $x$ axis, and the Fourier transform of it is spread by the inverse factor along the $p$ axis'': \emph{shrinking in position space makes expansion in momentum space}, the physicist says \ts{38}{1}{46:04}. There is a correction factor, $1/\lambda$ to the power of the dimension, a numerical factor: at the same time, if $\lambda>1$, the transform is lowered in height so as to preserve the area under the function, or rather the square-integral, which is preserved [precisely: this factor keeps the integral of the transform; its square integral equals that of the squeezed function $f(\lambda x)$, not that of $f$]. ``It's called Parseval's identity, and that will be instrumental later today'' (\cref{thm:fo-parseval}) \ts{38}{1}{46:33}.
 
 \begin{exercise}[Shift and scaling (as said in class)]\label{ex:fo-shift}
 ``Proof from the definition immediately, so you can do this as a homework exercise; that's good practice to work with the definition'' \ts{38}{1}{47:17}. Prove \cref{prop:fo-shift}.
@@ -237,8 +238,8 @@ For $z\in\C$ with $\operatorname{Re}z>0$ let $g_z(x):=\mathrm e^{-\frac z2\,x\cd
 where $z^{1/2}$ is the square root with the branch cut along the negative real axis.
 \end{lemma}
 \noindent\ts{38}{1}{52:43} (The lemma is true in $d$ dimensions, but because of the structure of everything it suffices to prove it in one dimension and then recompose it for several.) ``You look at this thing: it's a Gaussian, you know how it looks like; if you make $z$ bigger you shrink it''; the Fourier transform of a Gaussian is a Gaussian, but the $z$ jumped to the denominator, and there is a factor $1/\sqrt z$, to the power $d$ in $d$ dimensions \ts{38}{1}{53:14}. In $d$ dimensions $x^2$ means what one expects from undergraduate physics, $x\cdot x=x_1^2+\dots+x_d^2$ \ts{38}{1}{54:20}.
-
-\noindent\textbf{Proof.} \ts{38}{1}{54:47} Let $d=1$ first and first let $z$ be \emph{real} and positive. The Gaussian controlled by $z$ is $g_z(x)=\mathrm e^{-\frac z2x^2}$ \ts{38}{1}{55:17}. Derive with respect to $x$: the $2$'s cancel and $x$ comes in front,
+\begin{proof}
+\ts{38}{1}{54:47} Let $d=1$ first and first let $z$ be \emph{real} and positive. The Gaussian controlled by $z$ is $g_z(x)=\mathrm e^{-\frac z2x^2}$ \ts{38}{1}{55:17}. Derive with respect to $x$: the $2$'s cancel and $x$ comes in front,
 \begin{equation}\label{eq:fo-ode}
   g_z'(x)=-z\,x\,g_z(x) .
 \end{equation}
@@ -264,7 +265,8 @@ The integral over $\R$ has certainly been calculated once in life for real posit
 
 ``No, we are not done'': this was shown for real $z$, but the lemma is needed for complex $z$ as well. This is not so simple, because the square root of a complex number has several possible branches; to say what one means by the square root one has to place a \emph{branch cut}, here along the negative real axis (``did you do some function theory? do you know branch cuts? who knows that? okay, ignore, can do that too'') \ts{38}{1}{1:05:53}. The logic: the integral defining $\mathcal Fg_z$ is \emph{holomorphic} in $z$, i.e.\ complex differentiable (``a notion from functional analysis'', says the lecturer, not quite; it is a notion from function theory [?]) \ts{38}{1}{1:06:15}. Differentiability in the complex plane is a much stronger criterion than on the real line: on the real line there are only two ways to approach a point (a left limit and a right limit, which must coincide), in the complex plane many more \ts{38}{1}{1:06:39}; in particular every complex differentiable function is Taylor expandable, so all differentiable functions are actually analytic; ``holomorphicity is just the learned term for exactly that fact'' \ts{38}{1}{1:07:23}. Since the integral is holomorphic, the result can be extended to complex $z$ with positive real part: ``this is really a technicality, don't worry if you don't have the background'' \ts{38}{1}{1:07:51}.
 
-Finally the $d$-dimensional statement is the product of $d$ one-dimensional ones, since $g_z(x)=\prod_kg_z(x_k)$ and the exponential $\mathrm e^{-\mathrm ip\cdot x}$ factorises likewise. $\hfill\square$
+Finally the $d$-dimensional statement is the product of $d$ one-dimensional ones, since $g_z(x)=\prod_kg_z(x_k)$ and the exponential $\mathrm e^{-\mathrm ip\cdot x}$ factorises likewise.
+\end{proof}
 
 \begin{coursenote}[On the last step (not said in class)]
 The extension from real to complex $z$ is the identity theorem: both sides, $z\mapsto\int\mathrm e^{-\mathrm ipx}\mathrm e^{-zx^2/2}\dd x/\sqrt{2\pi}$ and $z\mapsto z^{-1/2}\mathrm e^{-p^2/2z}$ (principal branch), are holomorphic on $\operatorname{Re}z>0$ and agree on the positive real half-line, which has accumulation points inside the domain. In the ODE step the division by $\mathcal Fg_z$ is harmless, because the equation $(\mathcal Fg_z)'=-\frac pz\mathcal Fg_z$ is linear and $\bigl(\mathcal Fg_z\,\mathrm e^{p^2/2z}\bigr)'=0$ holds without dividing; it also works verbatim for complex $z$, so the detour through holomorphy could be avoided.
@@ -347,7 +349,9 @@ The direct calculation is not carried out in the lecture. With \cref{thm:fo-inve
 \begin{corollary}[Extension of the Fourier operator to $L^2(\R^d)$ by the BLT theorem]\label{cor:fo-L2}
 There exists a \emph{unique} bounded extension of $\mathcal F$ from $\mathcal S(\R^d)$ to all of $L^2(\R^d)$, again denoted $\mathcal F$ (and of norm $1$) \ts{38}{1}{1:35:17}.
 \end{corollary}
-\noindent\textbf{Proof.} \cref{thm:ba-blt}: $\mathcal F\colon\mathcal S(\R^d)\to L^2(\R^d)$ is a bounded linear map on a dense linear subspace of the normed space $L^2(\R^d)$, and $L^2(\R^d)$ is a Banach space (a Hilbert space, \cref{ch:c26}). $\hfill\square$
+\begin{proof}
+\cref{thm:ba-blt}: $\mathcal F\colon\mathcal S(\R^d)\to L^2(\R^d)$ is a bounded linear map on a dense linear subspace of the normed space $L^2(\R^d)$, and $L^2(\R^d)$ is a Banach space (a Hilbert space, \cref{ch:c26}).
+\end{proof}
 
 \begin{remark}[Why not define it like this from the start (as said in class)]\label{rem:fo-practice}
 ``You might say why didn't I write this down immediately in the beginning?'' The point is that the explicit definition with the integral $\mathrm e^{-\mathrm ip\cdot x}$ can only be executed on the Schwartz space; the BLT result is abstract, it says that the extension exists and is unique \ts{38}{1}{1:35:44}. But in the proof of the BLT theorem (\cref{ssec:ba-blt-proof}) there is an explicit construction how it works. So in practice, to Fourier transform an $f\in L^2(\R^d)$ which is not in the Schwartz space, one has to approximate it: $f=\lim_{n\to\infty}f_n$ with every $f_n$ in $\mathcal S(\R^d)$ \ts{38}{1}{1:36:35}. Such a sequence exists precisely because $\mathcal S(\R^d)$ lies dense (\cref{prop:fo-schwartz}); a bounded operator is always continuous, so the limit can jump out \ts{38}{1}{1:37:05}:

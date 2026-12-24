@@ -69,7 +69,7 @@ $[A_i\otimes\mathbf 1,\,A_j\otimes\mathbf 1]=i\,\epsilon_{ijk}\,A_k\otimes\mathb
 \end{proposition}
 \noindent As said in class (it is only checked ``quickly'': the identity factor is not touched) \ts{35}{1}{8:15}. So the lifted operators to the total system \emph{still are angular momentum operators} \ts{35}{1}{9:07}.
 
-\ts{35}{1}{9:27} Since $A$ is a spin-$j_A$ and $B$ a spin-$j_B$ system there is a common eigenbasis, as known from the last lecture (\cref{ch:c33}).
+\ts{35}{1}{9:27} Since $A$ is a spin-$j_A$ and $B$ a spin-$j_B$ system there is a common eigenbasis, as known from an earlier lecture (\cref{ch:c33}).
 
 \subsection{The definition of the total spin}\label{ssec:ts-def}
 
@@ -103,7 +103,7 @@ For a tripartite system one takes threefold tensor products, $J_i=A_i\otimes\mat
 
 \ts{35}{1}{18:04} The question asked in the beginning, now precisely formulated: what is the spectrum of $\vec J^{\,2}$ and the spectrum of the $J_i$? One cannot find common eigenvectors of $J_1,J_2,J_3$ because they do not commute, but one can ask for the spectrum of each of them, say $J_3$ \ts{35}{1}{18:27}. The result to be derived in this lecture:
 
-\begin{theorem}[Total spin of two spin systems (statement announced in class, proved in the rest of the lecture)]\label{thm:ts-claim}
+\begin{theorem}[Total spin of two spin systems (statement announced in class; the lower bound for $J$ is left to the problem sheet)]\label{thm:ts-claim}
 For a spin-$j_A$ and a spin-$j_B$ system,
 \begin{enumerate}
   \item the eigenvalues of $\vec J^{\,2}$ are the numbers $J(J+1)$ with $J=|j_A-j_B|,\ |j_A-j_B|+1,\ \dots,\ j_A+j_B$ (unit steps);
@@ -122,7 +122,8 @@ One needs the resulting objects, the \emph{Clebsch-Gordan coefficients}, for pra
 \begin{theorem}[Total spin operators satisfy the angular momentum algebra]\label{thm:ts-J}
 $[J_i,J_j]=i\,\epsilon_{ijk}J_k$ as maps on $\mathcal H_A\otimes\mathcal H_B$.
 \end{theorem}
-\noindent\textbf{Proof.} \ts{35}{1}{22:53} (``I already claimed it implicitly.'') Write $J_i=A_i\otimes\mathbf 1+\mathbf 1\otimes B_i$ (the lecturer does not say on which space the identity acts, ``it is clear by position''). It is best to evaluate a commutator by applying it to a basis, so that one can resolve the products: it suffices to know the action on simple elements $\alpha\otimes\beta$ with $\alpha\in\mathcal H_A$, $\beta\in\mathcal H_B$, because the whole thing is linear \ts{35}{1}{23:45}. (In the lecture the operator tensor product, ``diamond cross'', acts on a vector tensor product, ``box cross''; here both are written $\otimes$, as collapsed in \cref{ch:c34}.) The commutator means: first apply one, then the other, minus the other order:
+\begin{proof}
+\ts{35}{1}{22:53} (``I already claimed it implicitly.'') Write $J_i=A_i\otimes\mathbf 1+\mathbf 1\otimes B_i$ (the lecturer does not say on which space the identity acts, ``it is clear by position''). It is best to evaluate a commutator by applying it to a basis, so that one can resolve the products: it suffices to know the action on simple elements $\alpha\otimes\beta$ with $\alpha\in\mathcal H_A$, $\beta\in\mathcal H_B$, because the whole thing is linear \ts{35}{1}{23:45}. (In the lecture the operator tensor product, ``diamond cross'', acts on a vector tensor product, ``box cross''; here both are written $\otimes$, as collapsed in \cref{ch:c34}.) The commutator means: first apply one, then the other, minus the other order:
 \[
   [J_i,J_j](\alpha\otimes\beta)=(A_i\otimes\mathbf 1+\mathbf 1\otimes B_i)\bigl(A_j\alpha\otimes\beta+\alpha\otimes B_j\beta\bigr)\;-\;(i\leftrightarrow j)
 \]
@@ -135,7 +136,8 @@ and ``each of the terms appears again but with a minus in front and $i$ exchange
   [A_i,A_j]\alpha\otimes\beta\;+\;\alpha\otimes[B_i,B_j]\beta
   \;=\;i\epsilon_{ijk}\bigl(A_k\alpha\otimes\beta+\alpha\otimes B_k\beta\bigr)\;=\;i\epsilon_{ijk}\,J_k(\alpha\otimes\beta),
 \]
-using that the $A$'s and $B$'s are angular momentum operators and taking $i\epsilon_{ijk}$ out of the bracket \ts{35}{1}{27:49}. This holds for all $\alpha\in\mathcal H_A$, $\beta\in\mathcal H_B$; these are not all elements of the tensor product, but one can specialise to bases of $\mathcal H_A$ and $\mathcal H_B$, and a linear map is determined by its action on basis elements, hence $[J_i,J_j]=i\epsilon_{ijk}J_k$ as maps \ts{35}{1}{29:17}. \hfill$\square$
+using that the $A$'s and $B$'s are angular momentum operators and taking $i\epsilon_{ijk}$ out of the bracket \ts{35}{1}{27:49}. This holds for all $\alpha\in\mathcal H_A$, $\beta\in\mathcal H_B$; these are not all elements of the tensor product, but one can specialise to bases of $\mathcal H_A$ and $\mathcal H_B$, and a linear map is determined by its action on basis elements, hence $[J_i,J_j]=i\epsilon_{ijk}J_k$ as maps \ts{35}{1}{29:17}.
+\end{proof}
 
 \ts{35}{1}{30:01} So the definition of adding in this way produced an angular momentum operator on the total system. ``Think about whether you can come up with another one.'' \emph{Conclusion}: $J_1,J_2,J_3$ are angular momentum (spin) operators and thus the definition of the total spin operators is meaningful. ``It is good to clarify this, because otherwise one has a funny feeling about just defining something'' \ts{35}{1}{30:31}.
 
@@ -170,7 +172,9 @@ The vectors $\alpha_{j_A,m_A}\otimes\beta_{j_B,m_B}$ are simultaneous eigenvecto
 \end{align*}
 With $m_A=-j_A,\dots,j_A$ and $m_B=-j_B,\dots,j_B$ in unit steps this is an orthonormal eigenbasis of $\mathcal H_A\otimes\mathcal H_B$.
 \end{proposition}
-\noindent\textbf{Proof.} \ts{35}{1}{33:39} Each operator acts non-trivially only on one factor, the identity on the other factor returns it unchanged, and on that factor the action is the known one (eigenvalue $j_A(j_A+1)$ for $\vec A^{\,2}$, $m_A$ for $A_3$, and so on) \ts{35}{1}{34:24}; the same for the $B$-operators \ts{35}{1}{35:07}. That the products form an orthonormal basis of the tensor product was constructed in the last lecture (\cref{ch:c34}). \hfill$\square$
+\begin{proof}
+\ts{35}{1}{33:39} Each operator acts non-trivially only on one factor, the identity on the other factor returns it unchanged, and on that factor the action is the known one (eigenvalue $j_A(j_A+1)$ for $\vec A^{\,2}$, $m_A$ for $A_3$, and so on) \ts{35}{1}{34:24}; the same for the $B$-operators \ts{35}{1}{35:07}. That the products form an orthonormal basis of the tensor product was constructed in the last lecture (\cref{ch:c34}).
+\end{proof}
 
 \ts{35}{1}{36:33} In fact this only reproduces what was known: the first system has spin $j_A$, the other $j_B$, and the concrete values $m_A,m_B$ vary in the ranges dictated by $j_A,j_B$. One has an eigenbasis, but nothing is known about the eigenvalues of the total $\vec J^{\,2}$ and $J_3$, ``and that was actually what we wanted to calculate'' \ts{35}{1}{37:19}. Since the spectrum is pure point, to find the eigenvalues of the total spin one has to change to another basis in which these eigenvalues appear \ts{35}{1}{38:30}.
 
@@ -245,11 +249,13 @@ In the preview the lecturer says that $M$ is the sum of the two ``if $J$ is $j_A
 \begin{proposition}[Selection rule: $M=m_A+m_B$]\label{prop:ts-M}
 $C^{J,M}_{j_A,j_B;m_A,m_B}=0$ unless $m_A+m_B=M$. Hence only coefficients of the form $C^{J,\,m_A+m_B}_{j_A,j_B;m_A,m_B}$ can be non-zero (``possibly non-vanishing, some of them might vanish too'').
 \end{proposition}
-\noindent\textbf{Proof.} \ts{35}{1}{58:49} Apply $J_3=A_3\otimes\mathbf 1+\mathbf 1\otimes B_3$ to both bases. On the product basis, from the definition of $J_3$,
+\begin{proof}
+\ts{35}{1}{58:49} Apply $J_3=A_3\otimes\mathbf 1+\mathbf 1\otimes B_3$ to both bases. On the product basis, from the definition of $J_3$,
 \[
   J_3\,(\alpha_{j_A,m_A}\otimes\beta_{j_B,m_B})=(m_A+m_B)\,\alpha_{j_A,m_A}\otimes\beta_{j_B,m_B}
 \]
-\ts{35}{1}{59:20}. On the other set, by construction $J_3\psi_{J,M;j_A,j_B}=M\psi_{J,M;j_A,j_B}$ \ts{35}{1}{1:00:04}. By themselves these two give no conclusion, ``they are totally different vectors''; but apply $J_3$ to both sides of the expansion of $\psi_{J,M;j_A,j_B}$ (\cref{def:ts-cg}): the left side gives $M\psi_{J,M;j_A,j_B}=\sum_{m_A,m_B}M\,C\,\alpha\otimes\beta$, the right side gives $\sum_{m_A,m_B}(m_A+m_B)\,C\,\alpha\otimes\beta$ \ts{35}{1}{1:00:33}. Since the $\alpha\otimes\beta$ are linearly independent this cannot be consistent unless $C\cdot(m_A+m_B-M)=0$ for every pair, that is $C=0$ whenever $m_A+m_B\neq M$ \ts{35}{1}{1:01:24}. \hfill$\square$
+\ts{35}{1}{59:20}. On the other set, by construction $J_3\psi_{J,M;j_A,j_B}=M\psi_{J,M;j_A,j_B}$ \ts{35}{1}{1:00:04}. By themselves these two give no conclusion, ``they are totally different vectors''; but apply $J_3$ to both sides of the expansion of $\psi_{J,M;j_A,j_B}$ (\cref{def:ts-cg}): the left side gives $M\psi_{J,M;j_A,j_B}=\sum_{m_A,m_B}M\,C\,\alpha\otimes\beta$, the right side gives $\sum_{m_A,m_B}(m_A+m_B)\,C\,\alpha\otimes\beta$ \ts{35}{1}{1:00:33}. Since the $\alpha\otimes\beta$ are linearly independent this cannot be consistent unless $C\cdot(m_A+m_B-M)=0$ for every pair, that is $C=0$ whenever $m_A+m_B\neq M$ \ts{35}{1}{1:01:24}.
+\end{proof}
 
 \ts{35}{1}{1:02:08} So the sum can be restricted to the pairs $(m_A,m_B)$ with $m_A+m_B=M$: all the others contribute zero. ``That is the first insight'': one ambiguity, one thing that was not determined before, is eliminated \ts{35}{1}{1:02:28}.
 
@@ -263,7 +269,9 @@ $C^{J,M}_{j_A,j_B;m_A,m_B}=0$ unless $m_A+m_B=M$. Hence only coefficients of the
 \begin{proposition}[The top total spin]\label{prop:ts-jmax}
 Every $J$ that occurs satisfies $J\le j_A+j_B$.
 \end{proposition}
-\noindent\textbf{Proof.} \ts{35}{1}{1:04:20} By \cref{prop:ts-M}, $M=m_A+m_B$ runs, in unit steps (shown before), from $-(j_A+j_B)$ to $j_A+j_B$. If $M$ runs from $-J$ to $J$ (\cref{thm:sp-result}), the top value that $J$ can take is $j_A+j_B$ \ts{35}{1}{1:04:41}. \hfill$\square$
+\begin{proof}
+\ts{35}{1}{1:04:20} By \cref{prop:ts-M}, $M=m_A+m_B$ runs, in unit steps (shown before), from $-(j_A+j_B)$ to $j_A+j_B$. If $M$ runs from $-J$ to $J$ (\cref{thm:sp-result}), the top value that $J$ can take is $j_A+j_B$ \ts{35}{1}{1:04:41}.
+\end{proof}
 
 \ts{35}{1}{1:05:06} ``The top is the spin of the elephant and the spin of the earth'': $j_A+j_B$.
 
@@ -328,7 +336,7 @@ since $J(J+1)-M(M-1)=2J$ for $J=M$ \ts{35}{1}{1:20:44}. \textbf{Second way.} Use
 \]
 \ts{35}{1}{1:23:24}. ``So we lowered $M$ by one to obtain the next two Clebsch-Gordan coefficients, and we also got a new vector.'' Moreover, all others at this level vanish (``otherwise they would have to be there, there is a big sum''): those with the same upper labels but another index structure, for instance there is no $j_A-2$ at this level \ts{35}{1}{1:25:21}.
 
-\ts{35}{1}{1:26:10} To obtain the coefficients at the next level (still top $J$, $M$ lowered once more), apply $J_-$ again to the vector just obtained (``the one in the box'') and proceed in the same way: calculate it once via the abstract formula, once via the product formula, expand and read off the coefficients; at every step the number of non-vanishing coefficients grows (first one, then two, then up to four, and so on) \ts{35}{1}{1:26:58}. This terminates at $M=-(j_A+j_B)$, which follows from the abstract algebra: from $j_A+j_B$ down to there. ``If you want to know the Clebsch-Gordan coefficients there is no alternative but to do it'' \ts{35}{1}{1:27:18}.
+\ts{35}{1}{1:26:10} To obtain the coefficients at the next level (still top $J$, $M$ lowered once more), apply $J_-$ again to the vector just obtained (``the one in the box'') and proceed in the same way: calculate it once via the abstract formula, once via the product formula, expand and read off the coefficients; at every step the number of non-vanishing coefficients grows (in class: ``two will go into four, and so on''; two of the four terms belong to the same product vector $\alpha_{j_A,j_A-1}\otimes\beta_{j_B,j_B-1}$, so there are one, two, then at most \emph{three} coefficients) \ts{35}{1}{1:26:58}. This terminates at $M=-(j_A+j_B)$, which follows from the abstract algebra: from $j_A+j_B$ down to there. ``If you want to know the Clebsch-Gordan coefficients there is no alternative but to do it'' \ts{35}{1}{1:27:18}.
 
 \begin{example}[Two spin one half: the column for the top $J$ (as said in class, briefly)]\label{ex:ts-half-col}
 For two spin one half systems, ``elephant spin one half, earth spin one half'': start with the sum $J=1$, go down one step to $M=0$, one more to $M=-1$ and one is done; for higher spins one needs to continue further \ts{35}{1}{1:28:01}.
@@ -371,7 +379,7 @@ with $c_1,c_2$ the two Clebsch-Gordan coefficients to be found \ts{35}{1}{1:37:1
 \ts{35}{1}{1:39:05} Compare with the vector $\psi_{j_A+j_B,\,j_A+j_B-1;\,j_A,j_B}$ derived in the previous section: it is also a linear combination of the \emph{same two} known vectors (with the square-root coefficients). But it is a \emph{different} $\psi$, and different $\psi$'s are eigenvectors of $\vec J^{\,2}$ with different eigenvalues ($J(J+1)$ differs), hence \emph{orthogonal} (eigenvectors of a self-adjoint operator with different eigenvalues, \cref{ch:c27}) \ts{35}{1}{1:39:51}. Taking the inner product of the two right-hand sides, the cross terms drop out and one gets a relation between $c_1$ and $c_2$; in addition the vector is normalised, which gives a second relation, ``so you have two equations for two coefficients'' \ts{35}{1}{1:40:14}. From the orthogonality to the previously calculated $\psi$ on the one hand and the normalisation of the new one on the other, one derives the coefficients \ts{35}{1}{1:41:03}.
 
 \begin{coursenote}[The values written on the board are wrong (as said in class; our reading)]\label{cn:ts-second}
-At 1:41:58 to 1:43:14 the lecturer writes down two values, square roots of $j_A/(j_A+j_B)$ and $j_B/(j_A+j_B)$ (the subtitles do not show which index belongs to which; the values look like those of the \emph{previous} step, \cref{thm:ts-topcoef} and the formula after it [?]). In the following minutes he notices that this cannot be right: ``they can't be the same, of course, they couldn't be orthogonal; they have this relation already, this doesn't have this relation to that one; there's something wrong'' \ts{35}{1}{1:45:29}. His correction, as said: ``this one I calculated is \emph{minus} the square root of $j_A$ over $j_B$ times the other one'' \ts{35}{1}{1:46:17}, i.e.\ the orthogonality relation is
+At 1:41:58 to 1:43:14 the lecturer writes down two values, square roots of $j_A/(j_A+j_B)$ and $j_B/(j_A+j_B)$ (the first for $\alpha_{j_A,j_A-1}\otimes\beta_{j_B,j_B}$, the second for $\alpha_{j_A,j_A}\otimes\beta_{j_B,j_B-1}$: exactly the values of the \emph{previous} step, \cref{ssec:ts-desc}). In the following minutes he notices that this cannot be right: ``they can't be the same, of course, they couldn't be orthogonal; they have this relation already, this doesn't have this relation to that one; there's something wrong'' \ts{35}{1}{1:45:29}. His correction, as said: ``this one I calculated is \emph{minus} the square root of $j_A$ over $j_B$ times the other one'' \ts{35}{1}{1:46:17}, i.e.\ the orthogonality relation is
 \[
   c_1=-\sqrt{\tfrac{j_A}{j_B}}\;c_2 .
 \]
@@ -393,9 +401,11 @@ Check of orthogonality with the vector of the previous step: $\sqrt{\tfrac{j_A}{
 \ts{35}{1}{1:48:06} What is ``really on the problem sheet'' is that in the $M$ direction the table stops at $-(j_A+j_B)$, as it must, and in the $J$ direction it stops at $J=|j_A-j_B|$: it does not go lower than that (compare \cref{thm:ac-range} in Part I) \ts{35}{1}{1:48:29}.
 
 \begin{proposition}[Size of the table (as said in class, with corrections)]\label{prop:ts-size}
-The values of $J$ are $|j_A-j_B|,\dots,j_A+j_B$, that is $2\min(j_A,j_B)+1$ values, and $M$ takes $2(j_A+j_B)+1$ values from $-(j_A+j_B)$ to $j_A+j_B$. So the table that one has to calculate by this algorithm has the ``size'' $\bigl(2(j_A+j_B)+1\bigr)\bigl(2\min(j_A,j_B)+1\bigr)$.
+The values of $J$ are $|j_A-j_B|,\dots,j_A+j_B$, that is $2\min(j_A,j_B)+1$ values, and $M$ takes $2(j_A+j_B)+1$ values from $-(j_A+j_B)$ to $j_A+j_B$. So the table that one has to calculate by this algorithm has the ``size'' $\bigl(2(j_A+j_B)+1\bigr)\bigl(2\min(j_A,j_B)+1\bigr)$. [Not said in class: this is the bounding rectangle; the places with $|M|>J$ stay empty, and the number of vectors is $\sum_J(2J+1)=(2j_A+1)(2j_B+1)$. This count also shows that $J$ cannot go below $|j_A-j_B|$ once all the values above it occur.]
 \end{proposition}
-\noindent\textbf{Proof (as said in class).} \ts{35}{1}{1:48:49} The number of values of $J$ from $j_A+j_B$ down to $|j_A-j_B|$ in unit steps is $(j_A+j_B)-|j_A-j_B|+1$. Without loss of generality $j_A\ge j_B$ (otherwise exchange them), so the absolute value can be dropped and the count is $2j_B+1$, the \emph{minimum} of $2j_A,2j_B$, plus one \ts{35}{1}{1:49:45}. \hfill$\square$
+\begin{proof}
+(as said in class) \ts{35}{1}{1:48:49} The number of values of $J$ from $j_A+j_B$ down to $|j_A-j_B|$ in unit steps is $(j_A+j_B)-|j_A-j_B|+1$. Without loss of generality $j_A\ge j_B$ (otherwise exchange them), so the absolute value can be dropped and the count is $2j_B+1$, the \emph{minimum} of $2j_A,2j_B$, plus one \ts{35}{1}{1:49:45}.
+\end{proof}
 
 \begin{coursenote}[Counting slips (as said in class)]\label{cn:ts-count}
 The counting is done aloud with several corrections: first the lecturer writes ``$2j_B$'' and audience corrects ``it is the minimum'' \ts{35}{1}{1:50:05}; for $j_A=j_B=\tfrac12$ he first gets the table ``three times one'' and then realises the $+1$ is missing: it is $3\times2$ (three values of $M$, two values of $J$, namely $1$ and $0$) \ts{35}{1}{1:50:50}.
@@ -406,7 +416,7 @@ The lecturer says he seems to be failing an intelligence test: a piece of land o
 \end{aside}
 
 \begin{example}[Two spin one half systems (not said in class, a worked check of the algorithm)]\label{ex:ts-half}
-Let $j_A=j_B=\tfrac12$, $\uparrow=\alpha_{1/2,1/2}$, $\downarrow=\alpha_{1/2,-1/2}$, similarly for $B$. The top vector is $\psi_{1,1}=\uparrow\otimes\uparrow$. The formula derived above gives $\psi_{1,0}=\tfrac1{\sqrt2}(\downarrow\otimes\uparrow+\uparrow\otimes\downarrow)$; applying $J_-$ once more yields $\psi_{1,-1}=\downarrow\otimes\downarrow$. The second-to-top vector of \cref{rem:ts-second} is $\psi_{0,0}=\tfrac1{\sqrt2}(\uparrow\otimes\downarrow-\downarrow\otimes\uparrow)$, the \emph{singlet}, orthogonal to the three vectors of $J=1$ (the \emph{triplet}). The table has $3\times2$ entries, as in \cref{cn:ts-count}.
+Let $j_A=j_B=\tfrac12$, $\uparrow=\alpha_{1/2,1/2}$, $\downarrow=\alpha_{1/2,-1/2}$, similarly for $B$. The top vector is $\psi_{1,1}=\uparrow\otimes\uparrow$. The formula derived above gives $\psi_{1,0}=\tfrac1{\sqrt2}(\downarrow\otimes\uparrow+\uparrow\otimes\downarrow)$; applying $J_-$ once more yields $\psi_{1,-1}=\downarrow\otimes\downarrow$. The second-to-top vector of \cref{rem:ts-second} is $\psi_{0,0}=\tfrac1{\sqrt2}(\uparrow\otimes\downarrow-\downarrow\otimes\uparrow)$, the \emph{singlet}, orthogonal to the three vectors of $J=1$ (the \emph{triplet}). The table has $3\times2$ places, four of them filled, as in \cref{cn:ts-count}.
 \end{example}
 
 \begin{exercise}[Homework said in class]

@@ -135,7 +135,7 @@ Under the assumption \textnormal{(K)}, opening the second slit must give, on the
   \text{frequency}_{\text{both open}}\;\ge\;\text{frequency}_{3a}+\text{frequency}_{3b}.
 \]
 \end{proposition}
-Remarks, as made in class. The ``at least'' (mindestens) is sometimes forgotten, and it is the heart of the argument \ts{1}{1}{29:09}. The sum is realised if the odd contributions of the pirouettes do not occur; but the pattern could lie above the sum, for instance as a small interference pattern wiggling above it: ``everything that lies above is in principle conceivable with the classical kinematics, if I assume nothing but trajectories'' \ts{1}{1}{30:40}. Of course the area under the curve (the sum or integral over the detectors) cannot exceed the number of electrons shot; in fact much less (many get stuck at the front screen) \ts{1}{1}{31:22}. So we expect something in the hatched region above the sum.
+Remarks, as made in class. The ``at least'' (mindestens) is sometimes forgotten, and it is the heart of the argument \ts{1}{1}{29:09}. The sum is realised if the odd contributions of the pirouettes do not occur; but the pattern could lie above the sum, for instance as a small interference pattern wiggling above it: ``everything that lies above is in principle conceivable with the classical kinematics, if I assume nothing but trajectories'' \ts{1}{1}{30:40}. Of course the area under the curve (the sum or integral over the detectors) cannot exceed the number of electrons shot; in fact much less (many get stuck at the front screen) \ts{1}{1}{31:22}. So we expect something in the shaded region above the sum.
 
 \begin{nfigure}
 \begin{tikzpicture}[scale=1.0]
@@ -145,7 +145,7 @@ Remarks, as made in class. The ``at least'' (mindestens) is sometimes forgotten,
   \fill[orange!25,domain=-3.4:3.4,samples=80] (-3.4,0) -- plot (\x,{0.9*exp(-0.5*(\x-0.9)*(\x-0.9))+0.9*exp(-0.5*(\x+0.9)*(\x+0.9))}) -- (3.4,3.4) -- (-3.4,3.4) -- cycle;
   \draw[thick,orange!80!black,domain=-3.4:3.4,samples=80,smooth] plot (\x,{0.9*exp(-0.5*(\x-0.9)*(\x-0.9))+0.9*exp(-0.5*(\x+0.9)*(\x+0.9))});
   \node[orange!70!black,font=\footnotesize] at (2.7,1.15) {expected: sum 3a $+$ 3b};
-  \node[font=\footnotesize] at (0,3.1) {expected: anywhere above (hatched region)};
+  \node[font=\footnotesize] at (0,3.1) {expected: anywhere above (shaded region)};
   % observed
   \draw[thick,blue!70!black,domain=-3.4:3.4,samples=200,smooth] plot (\x,{1.9*exp(-0.2*\x*\x)*cos(\x*200/3.1416)*cos(\x*200/3.1416)});
   \node[blue!70!black,font=\footnotesize] at (-2.9,2.2) {observed};
@@ -160,7 +160,7 @@ And now the observation \ts{1}{1}{32:25}: the observed pattern is a modulated cu
 What is the only assumption made? That the particles move along trajectories. That is false. Full stop.
 
 \begin{theorem}[Experimentum crucis]\label{thm:ec-crucis}
-Electrons have no trajectories.
+Electrons have no trajectories [of the kind assumed here, where opening one hole does not influence the motion through the other. Not said in class: theories with trajectories guided by the whole wave, such as de Broglie--Bohm, are not excluded by this experiment].
 \end{theorem}
 \begin{proof}
 Assume \textnormal{(K)}. By \cref{prop:ec-expect} the frequency at every detector with both slits open is at least the sum of 3a and 3b; at some detectors the observed frequency is smaller (even zero, where 3a or 3b was not zero). This contradicts the observation; hence (K) is false \ts{1}{1}{35:19}. \qedhere
@@ -214,7 +214,7 @@ In quantum mechanics one has to distinguish between exclusive and interfering ch
 So in the first half we learned what the double slit and the hole control look like, with ``miraculous observations, which however are the actual observations''. After the break:
 
 \begin{remark}[The quantum eraser, as announced in class]\label{rem:ec-eraser}
-There is something even more crazy, ``I only tell you'': if one measures through which hole the particle went, with the two detectors, but afterwards \emph{erases this information irretrievably} (``one blows up the measuring instrument, for instance''), then the interference pattern is \emph{back} \ts{1}{1}{54:47}.
+There is something even more crazy, ``I only tell you'': if one measures through which hole the particle went, with the two detectors, but afterwards \emph{erases this information irretrievably} (``one blows up the measuring instrument, for instance''), then the interference pattern is \emph{back} [as said in class; see the correction at the student question below: destroying the record is not enough] \ts{1}{1}{54:47}.
 \end{remark}
 
 % ==================================================================
@@ -237,12 +237,12 @@ One may ask philosophically: if I do not measure whether it went through the one
 \end{coursenote}
 
 \begin{exercise}[Incomplete measurement (as said in class)]\label{ex:ec-partial}
-What happens if one measures incompletely, e.g.\ puts a detector at the upper hole and none at the lower one? ``A beautiful exercise: it must have an influence; we compute it as soon as we have the theory'' \ts{1}{1}{1:02:58}. (Not solved in this chapter; reappears after \cref{ch:c02}.)
+What happens if one measures incompletely, e.g.\ puts a detector at the upper hole and none at the lower one? ``A beautiful exercise: it must have an influence; we compute it as soon as we have the theory'' \ts{1}{1}{1:02:58}. (Not solved in these notes.)
 \end{exercise}
 
 \subsection{A question from the room: what is it that makes the difference?}\label{ssec:ec-question}
 
-A student asks: is it the measuring, or the information being present? If I have the apparatus there but do not measure, or if I measure and then delete the information, is it as before? ``What is it ultimately?'' Schuller: it is even so that, if you land on the last screen and have no interference pattern because you measured and stored the data in the computer, and \emph{after} you stored them you delete the information of which hole it went through, then the data change \emph{retroactively} and you have an interference pattern. ``I cannot help it, it is just so. My fault, but it is so.'' Is it the measuring or the information? ``Somehow it has to do with information. These are important questions; it is nice that we get there at once. These questions have to do with the \emph{interpretation}.'' We have experiments, and they do what they do; later in the course comes entanglement, ``even crazier''; the question is how it is to be interpreted. There is a whole research field, the interpretations of quantum mechanics. Schuller deliberately does not problematise this at the beginning, because he would have to name five interpretations and it would not sink in; the course goes on a straight path and at the end looks at various things. An interpretation always tries to make contact with things that we want to understand intuitively \ts{1}{1}{1:04:00}.
+A student asks: is it the measuring, or the information being present? If I have the apparatus there but do not measure, or if I measure and then delete the information, is it as before? ``What is it ultimately?'' Schuller: it is even so that, if you land on the last screen and have no interference pattern because you measured and stored the data in the computer, and \emph{after} you stored them you delete the information of which hole it went through, then the data change \emph{retroactively} and you have an interference pattern. [This is not correct as said: recorded data never change, and deleting the file brings nothing back. In the ``quantum eraser'' experiments the which-way record is itself measured in a suitable way, and an interference pattern appears only in the \emph{subset} of the hits selected by the result of that measurement; all hits together never show it.] ``I cannot help it, it is just so. My fault, but it is so.'' Is it the measuring or the information? ``Somehow it has to do with information. These are important questions; it is nice that we get there at once. These questions have to do with the \emph{interpretation}.'' We have experiments, and they do what they do; later in the course comes entanglement, ``even crazier''; the question is how it is to be interpreted. There is a whole research field, the interpretations of quantum mechanics. Schuller deliberately does not problematise this at the beginning, because he would have to name five interpretations and it would not sink in; the course goes on a straight path and at the end looks at various things. An interpretation always tries to make contact with things that we want to understand intuitively \ts{1}{1}{1:04:00}.
 
 For instance the \textbf{quantum eraser} (the name: one erases the information again), or the \emph{delayed quantum eraser}, in which one changes things after one has already measured, ``because all is one big quantum system''. This comes out of the formalism that we shall develop, and the experiment says so too. Whether ``it is the experiment'': one would have to say what is meant; it is as it is and we try to describe it. You can imagine that cause and effect get into trouble if one uses this naively: first one measures, then one erases the information, and then what one has measured is different. ``It is quantum mechanics. One must name these things at the very beginning, to see how crazy it is. But this is the world: so much for little point particles and humbug'' \ts{1}{1}{1:05:23}.
 

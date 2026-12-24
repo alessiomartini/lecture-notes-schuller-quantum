@@ -39,7 +39,7 @@ For a densely defined operator $A$,
 
 ``This is very useful''; mind that it has nothing to do with self-adjoint operators: for any densely defined operator the adjoint can be built and this holds \ts{27}{1}{1:05}. Another proposition ``which we are going to make heavy use of and which you really have to memorize, actually all the relations from today'' \ts{27}{1}{1:25}.
 
-Recall the inclusion symbol between operators (\cref{def:ba-ext}): $A\subseteq B$ is read ``$B$ is an extension of $A$'' and means two things. First, $D_A\subseteq D_B$; second, on the smaller of the two domains $A$ and $B$ coincide, $A\alpha=B\alpha$ for all $\alpha\in D_A$, ``because on the bigger domain I cannot even compare''. So $B$ has a bigger domain, but where the domain is that of $A$ it is just the operator $A$ \ts{27}{1}{1:50}.
+The inclusion symbol between operators (extension as in \cref{def:ba-ext}, but now to a larger domain that need not be the whole space): $A\subseteq B$ is read ``$B$ is an extension of $A$'' and means two things. First, $D_A\subseteq D_B$; second, on the smaller of the two domains $A$ and $B$ coincide, $A\alpha=B\alpha$ for all $\alpha\in D_A$, ``because on the bigger domain I cannot even compare''. So $B$ has a bigger domain, but where the domain is that of $A$ it is just the operator $A$ \ts{27}{1}{1:50}.
 
 \begin{proposition}[The adjoint reverses inclusions]\label{prop:sa-reverse}
 Let $A,B$ be densely defined with $A\subseteq B$. Then
@@ -387,12 +387,12 @@ A symmetric operator $A$ is essentially self-adjoint if and only if
 \[
   \ker(A^*+\bar z)=\{0\}=\ker(A^*+z)
 \]
-for $z\in\C\setminus\R$ (the lecture says ``for all $z$'' [?]).
+for one $z\in\C\setminus\R$, and then for all of them (the lecture says ``for all $z$'').
 \end{theorem}
 \ts{27}{1}{1:33:52} Again ``if and only if'' \ts{27}{1}{1:34:19}. One can trade having to look at the closure of the range, which may be more difficult to calculate in the example at hand, for the kernels of the adjoint: if one already has the adjoint for some other reason but does not know that the operator is self-adjoint, one checks only the kernels, and they must be the vector space containing only the zero vector. It is necessary too, and it can replace the range criterion, to which it is equivalent \ts{27}{1}{1:34:44}.
 
 \begin{proof}
-It is shown by calculating the range of $A+z$ and of $A+\bar z$ \ts{27}{1}{1:35:29}. If $M$ is a subset of $\mathcal H$ then $M^\perp$ is always a closed set (\cref{ch:c24}); hence the orthogonal complement of the orthogonal complement does not give back $M$ but its closure, $\overline M=(M^\perp)^\perp$ (this follows from what was shown before) \ts{27}{1}{1:35:58}. Thus
+It is shown by calculating the range of $A+z$ and of $A+\bar z$ \ts{27}{1}{1:35:29}. If $M$ is a linear subspace of $\mathcal H$ then $M^\perp$ is always a closed set (\cref{ch:c24}); hence the orthogonal complement of the orthogonal complement does not give back $M$ but its closure, $\overline M=(M^\perp)^\perp$ (this follows from what was shown before) \ts{27}{1}{1:35:58}. Thus
 \[
   \overline{\ran(A+\bar z)}=\bigl((\ran(A+\bar z))^\perp\bigr)^\perp .
 \]
@@ -408,7 +408,7 @@ It is a matter of solving the next problem sheet to note that $(A+\bar z)^*=A^*+
 \end{proof}
 
 \begin{coursenote}[On the end of the proof (reconstruction, not said in class)]
-The last step of the proof, as it is spoken, is a one-liner. Both directions: $\overline{\ran(A+\bar z)}=\mathcal H$ iff $(\ker(A^*+z))^\perp=\mathcal H$ iff $\ker(A^*+z)=\{0\}$ (a subspace whose orthogonal complement is everything contains only $0$, because it is orthogonal to itself), and the same with $z$ and $\bar z$ exchanged. So the conditions of \cref{thm:sa-ess-crit} and \cref{thm:sa-kernel-crit} are equivalent, and the second is necessary and sufficient because the first is. The lecture says the criterion for the kernels holds ``for all $z\in\C\setminus\R$''; the proof as given works for the same $z$ in both statements, i.e.\ with ``there exists'' like the range criterion. [?]
+The last step of the proof, as it is spoken, is a one-liner. Both directions: $\overline{\ran(A+\bar z)}=\mathcal H$ iff $(\ker(A^*+z))^\perp=\mathcal H$ iff $\ker(A^*+z)=\{0\}$ (a subspace whose orthogonal complement is everything contains only $0$, because it is orthogonal to itself), and the same with $z$ and $\bar z$ exchanged. So the conditions of \cref{thm:sa-ess-crit} and \cref{thm:sa-kernel-crit} are equivalent, and the second is necessary and sufficient because the first is. The lecture says the criterion for the kernels holds ``for all $z\in\C\setminus\R$''; the proof as given works for the same $z$ in both statements, i.e.\ with ``there exists'' like the range criterion. Both versions are correct: if the condition holds for one non-real $z$, the operator is essentially self-adjoint, and then it holds for every non-real $z$.
 \end{coursenote}
 
 So there is a single-star criterion; the downside is that one still has to calculate the adjoint, but it saves calculating the closure; calculating the closure just means taking the double orthogonal complement, ``and then you get the adjoint, no --- but the point is just that you put or you do not put a bar here'' (the dialogue with a student at this point is only partly audible) \ts{27}{1}{1:39:18}.

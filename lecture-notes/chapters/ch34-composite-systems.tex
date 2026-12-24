@@ -92,7 +92,7 @@ The lecture gives the pair $(2\psi,5\varphi)$ and says that it is simply \emph{n
 
 \subsection{Step 2: the equivalence relation}\label{ssec:cs-equiv}
 
-\ts{34}{1}{17:30} However one would like to identify certain elements: ``this smells like an equivalence relation, and it will be'' \ts{34}{1}{17:58}. One does not have an idea, one simply \emph{does it}: establish an equivalence relation $\sim$ on $T$ such that the following holds.
+\ts{34}{1}{17:30} However one would like to identify certain elements: ``this smells like an equivalence relation, and it will be'' \ts{34}{1}{17:58}. One does not have an idea, one simply \emph{does it}: establish an equivalence relation $\sim$ on $T$ such that the following holds [precisely: the smallest one with these properties that is also compatible with sums and with multiplication by numbers, so that both are defined on the classes].
 
 \begin{definition}[New concepts: the equivalence relation $\sim$ on $T$]\label{def:cs-sim}
 For linear combinations $\sum_{j=1}^{J}c_j\psi_j\in\mathcal H_1$ and $\sum_{k=1}^{K}d_k\varphi_k\in\mathcal H_2$ in the two entries of a pair,
@@ -196,7 +196,7 @@ This formula only really makes sense when both are finite dimensional (``it is t
 This is what was said at the beginning. In classical mechanics a second, identical copy of a system doubles the dimension of the phase space: the dimension of the state space of the composite system is the \emph{sum} of the dimensions of the individual ones. In quantum mechanics it is the \emph{product}, so the composite system ``contains much more'' \ts{34}{1}{42:21}. (The lecturer first tries to say this with information: one system has a bit, 0 and 1, two states; two together would then have \dots{} ``no, that's not true, it's not the sum; not the information, ah, hang on, I've got to be careful with the information'', and restates it in terms of the dimension of the state space \ts{34}{1}{43:04}.)
 \end{remark}
 
-\ts{34}{1}{43:26} If one feels uneasy about the whole construction above (which was basis independent), one can enter the game anew at this stage, accept $e_i\boxtimes f_j$ as a formal symbol for the basis, as is often done, and say that the tensor product is the set of all
+\ts{34}{1}{43:26} If one feels uneasy about the whole construction above (which was basis independent), one can enter the game anew at this stage, accept $e_i\boxtimes f_j$ (with $e_i$, $f_j$ orthonormal bases) as a formal symbol for the basis, as is often done, and say that the tensor product is the set of all
 \begin{equation}\label{eq:cs-exp}
   \sum_{i=1}^{\dim\mathcal H_1}\ \sum_{j=1}^{\dim\mathcal H_2}a_{ij}\,e_i\boxtimes f_j ,\qquad a_{ij}\in\C,\qquad \sum_{i,j}|a_{ij}|^2<\infty
 \end{equation}
@@ -207,7 +207,9 @@ This is what was said at the beginning. In classical mechanics a second, identic
 \begin{proposition}[Orthonormal bases (as said in class)]\label{prop:cs-onb}
 If $(e_i)$ is an orthonormal basis of $\mathcal H_1$ and $(f_j)$ one of $\mathcal H_2$, then $(e_i\boxtimes f_j)$ is an orthonormal basis of $\mathcal H_1\otimes\mathcal H_2$ \ts{34}{1}{46:04}.
 \end{proposition}
-\noindent\textbf{Proof.} \ts{34}{1}{46:27} By the definition of the inner product, \cref{eq:cs-ip}: $\langle e_i\boxtimes f_j,\,e_k\boxtimes f_l\rangle=\langle e_i,e_k\rangle_1\langle f_j,f_l\rangle_2=\delta_{ik}\delta_{jl}$. \hfill$\square$
+\begin{proof}
+\ts{34}{1}{46:27} By the definition of the inner product, \cref{eq:cs-ip}: $\langle e_i\boxtimes f_j,\,e_k\boxtimes f_l\rangle=\langle e_i,e_k\rangle_1\langle f_j,f_l\rangle_2=\delta_{ik}\delta_{jl}$.
+\end{proof}
 
 \subsection{The two practical rules}\label{ssec:cs-rules}
 
@@ -308,7 +310,7 @@ The tensor product $A\tpd B$ is the linear operator
 \begin{theorem}[Self-adjointness of $A\tpd B$]\label{thm:cs-sa}
 If $A$ is self-adjoint on $\mathcal H_1$ (with its inner product) and $B$ is self-adjoint on $\mathcal H_2$ (with its inner product), then $A\tpd B$ is self-adjoint on $\mathcal H_1\otimes\mathcal H_2$ (with the inner product of \cref{def:cs-ip}) \ts{34}{1}{1:13:35}.
 \end{theorem}
-(Self-adjoint ``on the space on which it is defined'', which goes without saying.) The proof is a problem on the problem sheet \ts{34}{1}{1:14:22}.
+(Self-adjoint ``on the space on which it is defined'', which goes without saying.) [As stated the theorem is for bounded operators. For unbounded $A$, $B$, such as position, $A\tpd B$ is first defined on the finite sums of $\varphi\boxtimes\psi$ with $\varphi\in D_A$, $\psi\in D_B$; there it is only essentially self-adjoint, and $A\tpd B$ then stands for its closure.] The proof is a problem on the problem sheet \ts{34}{1}{1:14:22}.
 
 \begin{theorem}[Spectra of tensor products of operators (as said in class, without proof)]\label{thm:cs-spec}
 For $A,B$ self-adjoint as before,
@@ -380,7 +382,8 @@ with the diamond-cross, the tensor product of the two maps, the $\varphi$-state 
 \begin{proposition}[Simple implies non-entangled]\label{prop:cs-simple}
 If $\Psi\in\mathcal H_1\otimes\mathcal H_2$ is simple, then $\rho_\Psi$ is non-entangled.
 \end{proposition}
-\noindent\textbf{Proof.} \ts{34}{1}{1:36:47} Let $\Psi=\varphi\otimes\psi$ with $\varphi\in\mathcal H_1$, $\psi\in\mathcal H_2$ (the lecturer changes the letters back and forth, but ``locally it is right''). Then by definition
+\begin{proof}
+\ts{34}{1}{1:36:47} Let $\Psi=\varphi\otimes\psi$ with $\varphi\in\mathcal H_1$, $\psi\in\mathcal H_2$ (the lecturer changes the letters back and forth, but ``locally it is right''). Then by definition
 \[
   \rho_\Psi\;=\;\frac{\langle\Psi,\,\cdot\,\rangle}{\langle\Psi,\Psi\rangle}\,\Psi ,
 \]
@@ -388,7 +391,8 @@ with the inner product on the tensor product \ts{34}{1}{1:37:42}. Take an argume
 \[
   \rho_\Psi(\alpha\otimes\beta)\;=\;\frac{\langle\varphi,\alpha\rangle_1\,\langle\psi,\beta\rangle_2}{\langle\varphi,\varphi\rangle_1\,\langle\psi,\psi\rangle_2}\;\varphi\otimes\psi\;=\;\frac{\langle\varphi,\alpha\rangle_1}{\langle\varphi,\varphi\rangle_1}\,\varphi\;\otimes\;\frac{\langle\psi,\beta\rangle_2}{\langle\psi,\psi\rangle_2}\,\psi ,
 \]
-where the first factor is all on the first space and the second all on the second space \ts{34}{1}{1:38:28}. The right-hand side is $\rho_\varphi(\alpha)\otimes\rho_\psi(\beta)=(\rho_\varphi\tpd\rho_\psi)(\alpha\otimes\beta)$, by the definition of the tensor product of operators, \cref{def:cs-opprod} \ts{34}{1}{1:39:19}. So $\rho_\Psi=\rho_\varphi\tpd\rho_\psi$: ``we see that if $\Psi$ is simple then the corresponding state is not entangled'' \ts{34}{1}{1:40:02}. \hfill$\square$
+where the first factor is all on the first space and the second all on the second space \ts{34}{1}{1:38:28}. The right-hand side is $\rho_\varphi(\alpha)\otimes\rho_\psi(\beta)=(\rho_\varphi\tpd\rho_\psi)(\alpha\otimes\beta)$, by the definition of the tensor product of operators, \cref{def:cs-opprod} \ts{34}{1}{1:39:19}. So $\rho_\Psi=\rho_\varphi\tpd\rho_\psi$: ``we see that if $\Psi$ is simple then the corresponding state is not entangled'' \ts{34}{1}{1:40:02}.
+\end{proof}
 
 \begin{remark}[The converse is an exercise (as said in class)]\label{rem:cs-converse}
 ``Now you can think about whether, if $\Psi$ is not simple, the state will then be entangled, and that is the case. Check whether the converse holds'' \ts{34}{1}{1:40:31}. This exercise may be a little academic, because one often speaks of these (the vectors $\varphi,\psi$) as the states of the individual parts of the system and of $\Psi$ as the state of the composite system, but in fact that is not quite true: because states were modelled as linear maps, the statement of being non-entangled comes as the tensor product of the corresponding maps \ts{34}{1}{1:40:56}.

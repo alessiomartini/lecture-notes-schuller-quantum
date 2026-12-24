@@ -16,7 +16,7 @@
 \end{sources}
 
 \begin{reading}[Where this lecture sits in the other notes]
-This lecture proves the spectral theorem stated in \cref{ch:c30} (\cref{thm:ip-spec}) and uses its inverse (\cref{thm:ip-inverse}), the integral $\int f\,\mathrm dP$ and the measures $\mu_\psi$ induced by a PVM (\cref{def:ip-induced}, \cref{prop:ip-bdd}, \cref{def:ip-unbounded}). In Part I the same theorem is met in the form with a spectral family (\cref{ch:c06} for the toddler version, \cref{ch:c07}: \cref{def:sg-schar}, \cref{thm:sg-spec}); the resolvent and the spectrum are in \cref{ch:c28} (\cref{def:sp-resolvent}), the commutator of observables in Part I in \cref{def:fw-commutator} and \cref{rem:ur-commuting}. The unitary group $\mathrm e^{-\mathrm itH}$ obtained here from the spectral theorem is the subject of the next lecture (Stone's theorem, \cref{ch:c32}, not yet written here).
+This lecture proves the spectral theorem stated in \cref{ch:c30} (\cref{thm:ip-spec}) and uses its inverse (\cref{thm:ip-inverse}), the integral $\int f\,\mathrm dP$ and the measures $\mu_\psi$ induced by a PVM (\cref{def:ip-induced}, \cref{prop:ip-bdd}, \cref{def:ip-unbounded}). In Part I the same theorem is met in the form with a spectral family (\cref{ch:c06} for the toddler version, \cref{ch:c07}: \cref{def:sg-schar}, \cref{thm:sg-spec}); the resolvent and the spectrum are in \cref{ch:c28} (\cref{def:sp-resolvent}), the commutator of observables in Part I in \cref{def:fw-commutator} and \cref{rem:ur-commuting}. The unitary group $\mathrm e^{-\mathrm itH}$ obtained here from the spectral theorem is the subject of the next lecture (Stone's theorem, \cref{ch:c32}).
 \end{reading}
 
 % ==================================================================
@@ -87,7 +87,7 @@ Since $\mathrm e^\lambda$ is unbounded, $\exp(A)$ is an unbounded operator with 
 \end{coursenote}
 
 \begin{example}[A projector squared]\label{ex:st-proj}
-Take the PVM itself and evaluate it on a Borel set: this is a projector, which has only the spectrum $\{0,1\}$ and can be written with the characteristic function as $P(\Omega)=\int\chi_\Omega\,\mathrm dP$, ``that is pretty obvious'' \ts{31}{1}{13:46}. If one is picky, the square $P(\Omega)^2$ is the function $\mathrm{sq}\colon\R\to\R$, $x\mapsto x^2$, applied to $P(\Omega)$, defined as the integral of $\mathrm{sq}\circ\chi_\Omega$ against $P$, in pointwise notation $\int\chi_\Omega(\lambda)^2\,\mathrm dP(\lambda)$ \ts{31}{1}{14:07}. (At first the lecturer writes $\mathrm{sq}\circ\mathrm{id}_\R$ and corrects himself: ``it's not $\mathrm{id}_\R$, it's this characteristic function'' \ts{31}{1}{15:04}.) The characteristic function only takes the values $0$ and $1$, so the square is simply not seen: $\chi_\Omega^2=\chi_\Omega$, and the result is again $P(\Omega)$ \ts{31}{1}{15:33}. ``Of course it must be, because it's a projector: if you square it you get the projector back, where squaring here means applying it once again.''
+Take the PVM itself and evaluate it on a Borel set: this is a projector, whose spectrum contains at most $0$ and $1$ and can be written with the characteristic function as $P(\Omega)=\int\chi_\Omega\,\mathrm dP$, ``that is pretty obvious'' \ts{31}{1}{13:46}. If one is picky, the square $P(\Omega)^2$ is the function $\mathrm{sq}\colon\R\to\R$, $x\mapsto x^2$, applied to $P(\Omega)$, defined as the integral of $\mathrm{sq}\circ\chi_\Omega$ against $P$, in pointwise notation $\int\chi_\Omega(\lambda)^2\,\mathrm dP(\lambda)$ \ts{31}{1}{14:07}. (At first the lecturer writes $\mathrm{sq}\circ\mathrm{id}_\R$ and corrects himself: ``it's not $\mathrm{id}_\R$, it's this characteristic function'' \ts{31}{1}{15:04}.) The characteristic function only takes the values $0$ and $1$, so the square is simply not seen: $\chi_\Omega^2=\chi_\Omega$, and the result is again $P(\Omega)$ \ts{31}{1}{15:33}. ``Of course it must be, because it's a projector: if you square it you get the projector back, where squaring here means applying it once again.''
 \end{example}
 
 These are uses of the spectral theorem: one immediately starts applying functions to operators by simply applying them to what is in front there. ``It's very easy. So the spectral theorem makes things very easy. The only thing you need to do for a given operator $A$, you need to find this projection-valued measure such that you can decompose it that way'' \ts{31}{1}{16:07}.
@@ -112,7 +112,7 @@ The key to the construction, as in the recipe of the last lecture, is the \emph{
 \]
 in both notations \ts{31}{1}{19:40}. Both notations are kept ``because they both appear and you need to see there's nothing'' \ts{31}{1}{20:02}.
 
-Now take any $\psi\in\mathcal H$ (important) and compute the sandwich $\langle\psi,R_A(z)\psi\rangle$, ``this object appeared in the recipe'' \ts{31}{1}{20:28}. By the last lecture (the matrix element of an integral against $P$ is the ordinary Lebesgue integral against $\mu_\psi$, \cref{prop:ip-bdd}):
+Now take any $\psi\in\mathcal H$ (important) and compute the sandwich $\langle\psi,R_A(z)\psi\rangle$, ``this object appeared in the recipe'' \ts{31}{1}{20:28}. By the last lecture (the matrix element of an integral against $P$ is the ordinary Lebesgue integral against $\mu_\psi$, \cref{ssec:ip-simple}, extended by continuity in \cref{ssec:ip-bounded}):
 \[
   \langle\psi,R_A(z)\psi\rangle=\int_\R\frac1{\lambda-z}\,\mathrm d\mu_\psi(\lambda),\qquad z\in\rho(A)
 \]
@@ -123,7 +123,7 @@ Now take any $\psi\in\mathcal H$ (important) and compute the sandwich $\langle\p
 An observation which will be important in a second \ts{31}{1}{22:45}. Look at the same expression for arbitrary $z$, leaving the slot open: a map from $\C$ to $\C$ (the inner product gives a complex number).
 
 \begin{definition}[New concepts: Herglotz function]\label{def:st-herglotz}
-A function $F$ defined on the complex numbers is a \textbf{Herglotz function} (``one often says just Herglotz'') if it maps the upper half plane into itself:
+A function $F$ defined on the complex numbers is a \textbf{Herglotz function} (``one often says just Herglotz'') if it is holomorphic on the upper half plane [not said in class, but needed for the inversion formula] and maps it into itself:
 \[
   F(\mathbb C^+)\subseteq\mathbb C^+,\qquad \mathbb C^+=\{z\in\C:\operatorname{Im}z>0\}
 \]
@@ -207,7 +207,7 @@ By the computation above (the sandwich of the Herglotz function at $z=t+\mathrm 
   \node[below] at (6,-0.05) {$t_2$};
   \node[left] at (-0.6,1) {$1$};
   \node[left] at (-0.6,0.5) {$\tfrac12$};
-  \node[above] at (4,1.02) {$\chi_{(t_1,t_2)}+\chi_{[t_1,t_2]}\,\big/\,2$};
+  \node[above] at (4,1.02) {$\bigl(\chi_{(t_1,t_2)}+\chi_{[t_1,t_2]}\bigr)/2$};
 \end{tikzpicture}
 \caption{The limit $\epsilon\downarrow0$ of $\frac1\pi\bigl[\arctan\frac{t_2-\lambda}\epsilon-\arctan\frac{t_1-\lambda}\epsilon\bigr]$ as a function of $\lambda$: $0$ outside $[t_1,t_2]$, $1$ inside, $\frac12$ at the two end points.}
 \end{nfigure}
@@ -361,7 +361,7 @@ which is defined on the entire Hilbert space, and bounded since $\|B\alpha\|\le\
 \end{example}
 
 \begin{coursenote}[The domain in the warning (not said in class; lecture error [?])]
-As stated, the argument does not give $\{0\}$: the domain of the composition is $D_{A\circ B}=\{\alpha\in\mathcal H: B\alpha\in D_A\}$, a set of \emph{arguments}, not the intersection of a range with $D_A$. Since $B\alpha=\langle\varphi,\alpha\rangle\psi$ and $\psi\notin D_A$, one finds $D_{A\circ B}=\{\varphi\}^\perp$, on which $A\circ B=0$. The domain of $[A,B]=A\circ B-B\circ A$ is $D_{A\circ B}\cap D_{B\circ A}=\{\varphi\}^\perp\cap D_A$ (since $D_{B\circ A}=D_A$, $B$ being defined everywhere), which in general is not $\{0\}$ and may fail to be dense. What the example does show is that the domain of a commutator with an unbounded operator shrinks and is not controlled by the domains of the two factors; whether it can be made trivial depends on a choice of $A,\varphi,\psi$ that the lecture does not give. The lesson of the lecture stands: the formula $AB-BA$ can contain very little information [?].
+As stated, the argument does not give $\{0\}$: the domain of the composition is $D_{A\circ B}=\{\alpha\in\mathcal H: B\alpha\in D_A\}$, a set of \emph{arguments}, not the intersection of a range with $D_A$. Since $B\alpha=\langle\varphi,\alpha\rangle\psi$ and $\psi\notin D_A$, one finds $D_{A\circ B}=\{\varphi\}^\perp$, on which $A\circ B=0$. The domain of $[A,B]=A\circ B-B\circ A$ is $D_{A\circ B}\cap D_{B\circ A}=\{\varphi\}^\perp\cap D_A$ (since $D_{B\circ A}=D_A$, $B$ being defined everywhere), which for $\varphi\neq0$ is never $\{0\}$ and never dense. What the example does show is that the domain of a commutator with an unbounded operator shrinks and is not controlled by the domains of the two factors; to make it trivial one needs a different $B$, for instance an injective one whose range meets $D_A$ only in $0$. The lesson of the lecture stands: the formula $AB-BA$ can contain very little information [?].
 \end{coursenote}
 
 ``Quite obviously, this nice formula of when you have this commutator will start failing miserably as soon as you deal with different unbounded operators'' \ts{31}{1}{1:37:12}. What to do is a longer story which will lead to a number of definitions, ``but not today'' \ts{31}{1}{1:37:34}. Today one at least defines what is meant by \emph{commuting operators} \ts{31}{1}{1:37:58}.
@@ -420,10 +420,10 @@ Two self-adjoint operators $A_1,A_2$ are said to \textbf{commute} if one of the 
 ``So you have three different ways of deciding this''; the one in the middle is called the Weyl way (``it's technically quite pleasing because these are unitaries''), then the resolvent way and the projector way. One could now prove that they all coincide, but this is not done \ts{31}{1}{1:53:40}. All these operators hold the essential information of $A$; all are bounded, so one can plug them into the commutator, and the left hand sides are bounded maps defined on all of $\mathcal H$. ``So there's a lot of information in them, and that is the information we want to use if we say they're commuting'' \ts{31}{1}{1:54:02}.
 
 \medskip
-\noindent\textbf{Student question.} ``You said it could be the same $\Omega$, or do they have to be the same?'' Schuller: if they are disjoint they do not see each other and the product is zero anyway; if they have an intersection one could choose the intersection, ``so it's rather trivial'' \ts{31}{1}{1:54:26}.
+\noindent\textbf{Student question.} ``You said it could be the same $\Omega$, or do they have to be the same?'' Schuller: if they are disjoint they do not see each other and the product is zero anyway [true only for two projectors of the \emph{same} PVM]; if they have an intersection one could choose the intersection, ``so it's rather trivial'' \ts{31}{1}{1:54:26}.
 
 \begin{coursenote}[The three conditions as written here (lecture imprecisions [?])]
-(1) In the Weyl way ``for some $t,s$'' is not enough in general: if, say, $\mathrm e^{\mathrm itA_1}=\mathrm{id}$ for one $t$ (spectrum in $\frac{2\pi}t\mathbb Z$) the commutator vanishes for that $t$ whatever $A_2$ is. The condition should hold for \emph{all} $t,s\in\R$ (the same in the case with $B$ bounded: for all $t$); for the resolvent one point does suffice, by analytic continuation of $z\mapsto R_A(z)$ [?]. (2) In the projector way the two sets are in general independent, $[P_{A_1}(\Omega_1),P_{A_2}(\Omega_2)]=0$ for all $\Omega_1,\Omega_2$; the answer to the student (``choose the intersection'') is only about why one may write the same symbol $\Omega$ when the sets are disjoint or equal, and does not justify identical sets for the general case [?]. (3) The word ``unitary because the norm is one'' see the note above.
+(1) In the Weyl way ``for some $t,s$'' is not enough in general: if, say, $\mathrm e^{\mathrm itA_1}=\mathrm{id}$ for one $t$ (spectrum in $\frac{2\pi}t\mathbb Z$) the commutator vanishes for that $t$ whatever $A_2$ is. The condition should hold for \emph{all} $t,s\in\R$ (the same in the case with $B$ bounded: for all $t$); for the resolvent one point does suffice, by analytic continuation of $z\mapsto R_A(z)$ and, to cross the real axis, because what commutes with the normal operator $R_A(z)$ commutes with its adjoint $R_A(\bar z)$ (Fuglede's theorem). (2) In the projector way the two sets are in general independent, $[P_{A_1}(\Omega_1),P_{A_2}(\Omega_2)]=0$ for all $\Omega_1,\Omega_2$; the answer to the student (``choose the intersection'') is only about why one may write the same symbol $\Omega$ when the sets are disjoint or equal, and does not justify identical sets for the general case [?]. (3) The word ``unitary because the norm is one'' see the note above.
 \end{coursenote}
 
 \subsection{The symbol $[A_1,A_2]=0$}\label{ssec:st-notation}

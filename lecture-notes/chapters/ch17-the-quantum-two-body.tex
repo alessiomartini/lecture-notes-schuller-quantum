@@ -18,7 +18,7 @@
 \begin{reading}[Where this lecture sits in the other notes]
 Classical counterpart: Theoretische Mechanik (TP-1), lecture 12, the classical two-body problem (centre of mass, reduced mass, effective potential, Kepler orbits); the lecture here repeats the same strategy quantum-mechanically.
 It uses the angular-momentum algebra and its eigenvalues \cref{ch:c14}, the tensor product of Hilbert spaces \cref{ch:c15} (here $L^2(\R^3)\otimes L^2(\R^3)=L^2(\R^6)$) and the strategy of adding commuting observables used in \cref{ch:c14} and \cref{ch:c16}. It prepares \cref{ch:c18} (the hydrogen atom), where the radial equation is solved for the Coulomb potential.
-In the other Schuller sets and in Part II: [check later].
+Part II does not treat the quantum two-body problem.
 \end{reading}
 
 % ==================================================================
@@ -72,7 +72,7 @@ This is the \emph{definition} of the two-body Hamiltonian. The potential will ha
 What do we want to find in a quantum-mechanical problem? The wave function if we can get it, but what really interests us are the measured values, the possible measurements on such a system. Given the operator, one can ask: what is its \emph{spectrum}, the possible measured values? \ts{17}{1}{16:03} Indeed one can observe them in the spectral lines of hydrogen, which are the photons emitted when falling from one energy level to another \ts{17}{1}{16:27}.
 
 \begin{remark}[The test (as said in class)]\label{rem:tb-test}
-The spectrum of the two-body Hamiltonian is what we want to predict, and it should \emph{not} be continuous. If the computation gave the whole real line and nothing else, not even discrete eigenvalues embedded in it, quantum mechanics would have failed, since it would not manage to predict the energy levels seen in experiment for hydrogen \ts{17}{1}{16:54}. ``This is a very clear test of the theory, and the theory has to pass it'' \ts{17}{1}{17:16}: but we may not add anything new, the theory stands finished; one must compute in a disciplined way and see whether it works \ts{17}{1}{17:36}.
+The spectrum of the two-body Hamiltonian [of its relative part $H_{\rm rel}$: the free motion of the centre of mass always adds a continuous spectrum] is what we want to predict, and it should \emph{not} be continuous. If the computation gave the whole real line and nothing else, not even discrete eigenvalues embedded in it, quantum mechanics would have failed, since it would not manage to predict the energy levels seen in experiment for hydrogen \ts{17}{1}{16:54}. ``This is a very clear test of the theory, and the theory has to pass it'' \ts{17}{1}{17:16}: but we may not add anything new, the theory stands finished; one must compute in a disciplined way and see whether it works \ts{17}{1}{17:36}.
 \end{remark}
 
 % ==================================================================
@@ -105,7 +105,7 @@ The Hamiltonian splits as
 \end{equation}
 a free part for the centre-of-mass motion (Schwerpunkt) and a one-particle problem for the relative motion \ts{17}{1}{24:32}.
 \end{proposition}
-This is quite analogous to the classical strategy; but that it works one sees from the computation leading to it, not from analogy arguments \ts{17}{1}{25:02}. [Not said in class: $H_{\rm sp}$ acts only on $Y$ and $H_{\rm rel}$ only on $r$, so they commute; the eigenfunctions of $H$ are products $\chi(Y)\phi(r)$ with energy the sum of the two energies. This is why it suffices to know the two spectra separately.]
+This is quite analogous to the classical strategy; but that it works one sees from the computation leading to it, not from analogy arguments \ts{17}{1}{25:02}. [Not said in class: $H_{\rm sp}$ acts only on $Y$ and $H_{\rm rel}$ only on $r$, so they commute; the (generalised) eigenfunctions of $H$ are products $\chi(Y)\phi(r)$, with $\chi$ a plane wave, with energy the sum of the two energies. This is why it suffices to know the two spectra separately.]
 
 The spectrum of $H_{\rm sp}$ is that of the free particle, $\operatorname{Spec}H_{\rm sp}=\R_0^+=[0,\infty)$: one can give it any positive energy, it is just a $p^2$ \ts{17}{1}{25:35}. The question that interests us, to which we have reduced everything, is the spectrum of the relative-motion part. If it too were all of $\R_0^+$, ``we have lost'': then for every potential, in particular for the Coulomb potential, there would be no spectral lines, ``quantum mechanics as a theory dead''; it cannot be, and it is not so \ts{17}{1}{26:07}. This is the task of today \ts{17}{1}{26:36}.
 
@@ -285,12 +285,12 @@ depending on the angular momentum one has \ts{17}{1}{1:06:43}. So we have just t
   \node[blue!70!black,right] at (5.6,-0.55) {$V$ (Coulomb, attractive)};
   \node[orange!85!black,right] at (1.3,1.45) {$\hbar^2l(l+1)/2\mu r^2$};
   \node[red!75!black,right] at (3.2,-1.35) {$V_{\rm eff}$};
-  \draw[dotted] (0,-1.1) -- (4.6,-1.1);
-  \draw[dotted] (1.2,-1.1) -- (1.2,0);
-  \draw[dotted] (3.4,-1.1) -- (3.4,0);
-  \node[below] at (1.2,0) {\scriptsize $r_{\min}$};
-  \node[below] at (3.4,0) {\scriptsize $r_{\max}$};
-  \node[left] at (0,-1.1) {\scriptsize $E<0$};
+  \draw[dotted] (0,-0.6) -- (4.6,-0.6);
+  \draw[dotted] (0.634,-0.6) -- (0.634,0);
+  \draw[dotted] (2.366,-0.6) -- (2.366,0);
+  \node[above] at (0.634,0) {\scriptsize $r_{\min}$};
+  \node[above] at (2.366,0) {\scriptsize $r_{\max}$};
+  \node[left] at (0,-0.6) {\scriptsize $E<0$};
 \end{tikzpicture}
 \caption*{The effective potential \eqref{eq:tb-Veff} for an attractive Coulomb potential (schematic, drawn from the description in class): the Coulomb part (dashed blue) plus the angular-momentum barrier $\propto l(l+1)/r^2$ (dashed orange). For an energy $E<0$ a classical particle moves between $r_{\min}$ and $r_{\max}$ (ellipse); at $E=0$ it is the parabola, for $E>0$ hyperbolae.}\label{fig:tb-Veff}
 \end{nfigure}
