@@ -41,8 +41,8 @@ For all $\psi\in\mathcal S(\R^3)$
 \]
 \ts{33}{1}{5:29}.
 \end{theorem}
-
-\noindent\textbf{Proof.} \ts{33}{1}{5:29} The commutator is the composition $[L_1,L_2]\psi=L_1(L_2\psi)-L_2(L_1\psi)$. The restriction to the domain of essential self-adjointness is needed because only then one knows that $L_2\psi$ lies in the domain of $L_1$, so that the first term makes sense \ts{33}{1}{5:54}. Plugging in the definitions, with $(-\mathrm i)^2=-1$ pulled to the front by linearity,
+\begin{proof}
+\ts{33}{1}{5:29} The commutator is the composition $[L_1,L_2]\psi=L_1(L_2\psi)-L_2(L_1\psi)$. The restriction to the domain of essential self-adjointness is needed because only then one knows that $L_2\psi$ lies in the domain of $L_1$, so that the first term makes sense \ts{33}{1}{5:54}. Plugging in the definitions, with $(-\mathrm i)^2=-1$ pulled to the front by linearity,
 \[
   [L_1,L_2]\psi=-\Bigl[(x_2\partial_3-x_3\partial_2)(x_3\partial_1\psi-x_1\partial_3\psi)-(x_3\partial_1-x_1\partial_3)(x_2\partial_3\psi-x_3\partial_2\psi)\Bigr]
 \]
@@ -55,7 +55,8 @@ For all $\psi\in\mathcal S(\R^3)$
 \[
   [L_1,L_2]\psi=x_1\partial_2\psi-x_2\partial_1\psi=\mathrm i\cdot\bigl(-\mathrm i\,(x_1\partial_2-x_2\partial_1)\psi\bigr)=\mathrm i\,L_3\psi
 \]
-\ts{33}{1}{13:05}. The other two relations follow in the same way \ts{33}{1}{14:40}. \hfill$\square$
+\ts{33}{1}{13:05}. The other two relations follow in the same way \ts{33}{1}{14:40}.
+\end{proof}
 
 \medskip
 \noindent The lecturer stresses that this holds for all $\psi$ in the Schwartz space, that is on the domain of essential self-adjointness; one could not write it on all of $L^2$ and normally not on all of the Stone domain \ts{33}{1}{13:52}. The calculation is a very standard textbook one; the only thing done here is to pay a little more attention to the domain, which is an application of the last lecture \ts{33}{1}{14:15}.
@@ -269,8 +270,8 @@ For $\mu\ge0$ the larger of $\mu(\mu-1)$ and $\mu(\mu+1)$ is $\mu(\mu+1)=|\mu|(|
   J_3\,(J_+\psi_{\lambda,\mu})=(\mu+1)\,(J_+\psi_{\lambda,\mu}),
 \end{equation}
 i.e.\ acting with $J_+$ keeps the $\Omega$-eigenvalue $\lambda$ and raises the $J_3$-eigenvalue by one \ts{33}{1}{1:17:56}. The lecturer first says this as ``it is still an eigenvector'' and then stops himself: what was written is correct, what was said was slightly incorrect; one can derive these relations, but they are \emph{only} relations, an eigenvector must not be zero (see below) \ts{33}{1}{1:19:13}.
-
-\noindent\textbf{Proof.} \ts{33}{1}{1:19:36} A general trick: for two operators acting in succession one can always swap the order if one compensates by the commutator \emph{in the order the original one had}: $\Omega J_+=J_+\Omega+[\Omega,J_+]$ (that is just the definition of the commutator; for quick calculation without sign mistakes, ``swap and keep it but put brackets around it'') \ts{33}{1}{1:20:02}. Here $\Omega$ is a Casimir operator, so $[\Omega,J_+]=0$ and
+\begin{proof}
+\ts{33}{1}{1:19:36} A general trick: for two operators acting in succession one can always swap the order if one compensates by the commutator \emph{in the order the original one had}: $\Omega J_+=J_+\Omega+[\Omega,J_+]$ (that is just the definition of the commutator; for quick calculation without sign mistakes, ``swap and keep it but put brackets around it'') \ts{33}{1}{1:20:02}. Here $\Omega$ is a Casimir operator, so $[\Omega,J_+]=0$ and
 \[
   \Omega J_+\psi_{\lambda,\mu}=J_+\Omega\psi_{\lambda,\mu}=\lambda\,J_+\psi_{\lambda,\mu},
 \]
@@ -278,7 +279,8 @@ where $\Omega$ acts first and pulls out $\lambda$, and $J_+$ is linear \ts{33}{1
 \[
   J_3J_+\psi_{\lambda,\mu}=J_+J_3\psi_{\lambda,\mu}+[J_3,J_+]\psi_{\lambda,\mu}=\mu\,J_+\psi_{\lambda,\mu}+J_+\psi_{\lambda,\mu}=(\mu+1)\,J_+\psi_{\lambda,\mu}
 \]
-where now the commutator does not drop out, but one knows it: $[J_3,J_+]=J_+$ \ts{33}{1}{1:21:39}. \hfill$\square$
+where now the commutator does not drop out, but one knows it: $[J_3,J_+]=J_+$ \ts{33}{1}{1:21:39}.
+\end{proof}
 
 \smallskip
 \noindent\textbf{Caveat} \ts{33}{1}{1:23:00}. Can one conclude that $J_+\psi_{\lambda,\mu}$ is a common eigenvector of $\Omega$ and $J_3$? It satisfies the eigenvalue equations, but an eigenvector must not be the zero vector, so the conclusion is: \emph{unless $J_+\psi_{\lambda,\mu}$ is the zero vector of the Hilbert space}, it is a common eigenvector of $\Omega$ and $J_3$, a different one from the original, because it has a different $J_3$-eigenvalue \ts{33}{1}{1:23:43}. (A student points out that an eigenvector must not be zero; the lecturer: ``second time today''.)

@@ -18,7 +18,7 @@
 \begin{reading}[Where this lecture sits in the other notes]
 It solves the radial equation derived in \cref{ch:c17} (two-body problem, ansatz $u_E(r)/r\cdot Y_l^m$, boundary condition $u_E\propto r^{l+1}$), for the Coulomb potential. It uses the spherical harmonics and the eigenvalues of $\vec L^{\,2}$ and $L_3$ from \cref{ch:c14}, the notions of point spectrum, generalised eigenvalue and tempered distribution from \cref{ch:c08}, and the measurement values as the spectrum from \cref{ch:c09}.
 In Schuller's Geometric Anatomy of Theoretical Physics: chapter 28 (the Kepler problem and the symmetry $\mathfrak{so}(4)$), which classically explains why the energy will turn out to depend on $n=m+l+1$ only (hidden symmetry; not said in this lecture).
-In Part II (Lectures on Quantum Theory): [check later].
+Part II does not solve the hydrogen atom.
 \end{reading}
 
 % ==================================================================
@@ -90,7 +90,7 @@ so that in both cases $K^2=2\mu E/\hbar^2$; the small $k$ is the natural quantit
 
 \begin{itemize}
   \item For $E>0$: $u(r)\simeq c\,e^{\pm iKr}$, \emph{oscillating} solutions (differentiating twice gives $-K^2$) \ts{18}{1}{9:02}.
-  \item For $E<0$: $u(r)\simeq c\,e^{\pm kr}$, one decaying and one exploding solution (two solutions, since the second derivative of $e^{\pm kr}$ gives $k^2$ in both cases) \ts{18}{1}{9:32}.
+  \item For $E<0$: $u(r)\simeq c\,e^{\pm kr}$, one decaying and one exploding solution (two solutions, since the second derivative of $e^{\pm kr}$ gives $k^2$ in both cases) \ts{18}{1}{9:32}. [Not said in class: because the Coulomb potential decays only like $1/r$, the exact asymptotics carry an extra power of $r$, namely $r^{\pm iZ/(Kr_0)}$ for $E>0$ and $r^{\mp Z/(kr_0)}$ for $e^{\pm kr}$; it does not change which solutions are square integrable.]
 \end{itemize}
 In terms of $K$ both are $u(r)\simeq c\,e^{iKr}$ (and $e^{-iKr}$) \ts{18}{1}{13:07}.
 
@@ -247,7 +247,7 @@ When does it break off? By \cref{prop:hy-term} when the first parameter $a$ is a
 ``We must now insert what we know. This is one of the greatest first results of quantum mechanics that you have computed, because you really look at nature'' \ts{18}{1}{46:56}.
 
 \begin{theorem}[Bound-state energies of hydrogen-like atoms]\label{thm:hy-E}
-The point spectrum of the radial Hamiltonian \eqref{eq:hy-radial} with the Coulomb potential \eqref{eq:hy-V} is
+The point spectrum (the union over all $l$; for fixed $l$ only $n\ge l+1$ occurs) of the radial Hamiltonian \eqref{eq:hy-radial} with the Coulomb potential \eqref{eq:hy-V} is
 \begin{equation}\label{eq:hy-En}
   E_n=-\frac{Z^2e^4\mu}{2\hbar^2}\;\frac1{n^2},\qquad n\in\mathbb N=\{1,2,3,\dots\},
 \end{equation}

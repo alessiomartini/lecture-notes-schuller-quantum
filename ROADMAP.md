@@ -56,7 +56,11 @@
 ## Decisioni e cose provate
 - 2026-12-17: TP-2 lectures 11-20 are written from the FAU.tv German subtitles (`raw/NNN-fau.de.vtt`, no hand transcription, no whisper). FAU.tv does not support a start time in the URL (`?t=` and `#t=` tried: the player stays at 0), so `\ts` for lectures without YouTube id links to the clip page (`\tsvideourl`) and the time is only in the tag text.
 
+## Content review (formulas recomputed, statements and references checked)
+- Chapters reviewed so far: 16, 18, 35.
+
 ## Log
+- 2026-12-24: content review started; stale cross-references to Part I/II resolved, all proofs in the proof environment.
 - 2026-12-22: layout back to A4, one column: no right column, examples/proofs inline, course notes (grey) and history (brown) as real PDF comments (margin icon, text in popup); scroll build dropped; abstract says how the notes were made.
 - 2026-12-18: written ch41 (QT lecture 21, last lecture: Schrödinger continuity equation, Newtonian vs relativistic spacetime, Klein-Gordon and Dirac without probability density, Fock space, standard model/Feynman diagrams, QFT foundations, Unruh/Hawking); the inventory title "Periodic potentials" is wrong, offset FAU-YouTube 0 checked; ch40/ch20 pointers fixed; paged build clean.
 - 2026-12-18: written ch40 (QT L20: periodic potentials, first of two: class of potentials (periodic, piecewise continuous, bounded) and announced energy bands, solid-state example, generalised eigenvalue equation with rigged Hilbert spaces/Gelfand triple announced, complex E trick, fundamental solutions, entire dependence on E quoted, fundamental matrix with det 1 (proof), shifted solutions and M(a,E), translation operator and Bloch functions, Floquet's theorem quoted, 2x2 eigenvalue problem, lambda2=1/lambda1, boundedness gives lambda=e^{i theta}, Gamma(E)=cos theta, energy bands from smoothness of Gamma, numerical picture, student question on open intervals left open in class with the correction that the spectrum is closed, generalisations; offset 0 checked at four points against the whisper file; FAU vtt starts at the greeting, no gap, no filler),

@@ -84,7 +84,9 @@ are the \emph{same} classical observable, since $qp-pq=0$ for real numbers (the 
 \]
 because $[Q,P]=\mathrm i\hbar\,\mathbf 1$ on the Schwartz space (``before I said $\mathrm i$, there I had set $\hbar=1$'') \ts{36}{1}{17:24}. For a suitable $g$ this is a different operator.
 \end{proposition}
-\noindent\textbf{Proof.} \ts{36}{1}{18:08} The first line is the rule applied to $f'$ (as in the lecture, the rule applied to $(qp-pq)\,g$ gives the commutator $QP-PQ$ times $g(Q,P)$; how $g(Q,P)$ itself is ordered is not discussed). The commutator of $Q$ and $P$ is $\mathrm i\hbar$ times the identity, so the second term is $\mathrm i\hbar\,g(Q,P)$, which is non-zero whenever $g(Q,P)\ne0$ \ts{36}{1}{18:53}. $\hfill\square$
+\begin{proof}
+\ts{36}{1}{18:08} The first line is the rule applied to $f'$ (as in the lecture, the rule applied to $(qp-pq)\,g$ gives the commutator $QP-PQ$ times $g(Q,P)$; how $g(Q,P)$ itself is ordered is not discussed). The commutator of $Q$ and $P$ is $\mathrm i\hbar$ times the identity, so the second term is $\mathrm i\hbar\,g(Q,P)$, which is non-zero whenever $g(Q,P)\ne0$ \ts{36}{1}{18:53}.
+\end{proof}
 
 \begin{coursenote}[On the choice $g=f$ (as said in class)]\label{cn:ho-g}
 The lecture says that one can certainly find a $g$ for which this does not vanish, for instance $g=f$, and then ``you get double the other observable''. With the factor $\mathrm i\hbar$ found above the result is rather $(1+\mathrm i\hbar)\,f(Q,P)$, not twice $f(Q,P)$ [?]. The point of the lecture is only that the two quantum operators differ ``in a terribly degenerate way'' (``in general, of course, for a choice of $g$ that makes this vanish'' they would agree) \ts{36}{1}{19:19}.
@@ -182,7 +184,8 @@ On $\mathcal S(\R)$,
   H=\hbar\omega\Bigl(a_+\circ a_-+\tfrac12\,\mathbf 1\Bigr).
 \end{equation}
 \end{theorem}
-\noindent\textbf{Proof.} \ts{36}{1}{38:27} ``This will turn out to be the key to solving the spectral problem''; it is checked by plugging in the definitions \ts{36}{1}{38:55}. Careful: this looks like the third binomial formula, but ``that is only valid if everything commutes, like all the binomial formulae: if you operate with non-commuting objects, don't use the binomial theorems, they are just wrong'' \ts{36}{1}{40:13}. Multiply out term by term, in the given order:
+\begin{proof}
+\ts{36}{1}{38:27} ``This will turn out to be the key to solving the spectral problem''; it is checked by plugging in the definitions \ts{36}{1}{38:55}. Careful: this looks like the third binomial formula, but ``that is only valid if everything commutes, like all the binomial formulae: if you operate with non-commuting objects, don't use the binomial theorems, they are just wrong'' \ts{36}{1}{40:13}. Multiply out term by term, in the given order:
 \[
   a_+a_-=\alpha^2\,QQ+\mathrm i\alpha\beta\,QP-\mathrm i\alpha\beta\,PQ-\mathrm i^2\beta^2\,PP
   =\frac{m\omega}{2\hbar}\,QQ+\frac1{2m\hbar\omega}\,PP+\frac{\mathrm i}{2\hbar}\,(QP-PQ),
@@ -192,7 +195,8 @@ the first with the first, the first with the second ($+\mathrm i\alpha\beta\,QP$
   \hbar\omega\,a_+a_-=\frac1{2m}\,PP+\tfrac12m\omega^2\,QQ+\frac{\mathrm i\omega}{2}\,[Q,P]
   =\frac1{2m}\,PP+\tfrac12m\omega^2\,QQ-\tfrac12\hbar\omega\,\mathbf 1 ,
 \]
-because $[Q,P]=\mathrm i\hbar\,\mathbf 1$ (``before I said $\mathrm i$, but there I had set $\hbar$ to $1$, here I have to plug in $\mathrm i\hbar$''), and $\mathrm i\cdot\mathrm i=-1$; so the term with the commutator is $-\tfrac12\hbar\omega\mathbf 1$ and cancels the $+\tfrac12\hbar\omega\mathbf 1$ in \eqref{eq:ho-Ha} \ts{36}{1}{43:47}. What remains is $\frac1{2m}PP+\frac12m\omega^2QQ$, which is what was defined as the oscillator \ts{36}{1}{44:19}. $\hfill\square$
+because $[Q,P]=\mathrm i\hbar\,\mathbf 1$ (``before I said $\mathrm i$, but there I had set $\hbar$ to $1$, here I have to plug in $\mathrm i\hbar$''), and $\mathrm i\cdot\mathrm i=-1$; so the term with the commutator is $-\tfrac12\hbar\omega\mathbf 1$ and cancels the $+\tfrac12\hbar\omega\mathbf 1$ in \eqref{eq:ho-Ha} \ts{36}{1}{43:47}. What remains is $\frac1{2m}PP+\frac12m\omega^2QQ$, which is what was defined as the oscillator \ts{36}{1}{44:19}.
+\end{proof}
 
 \begin{coursenote}[Slips in this computation, and questions (as said in class)]
 The factor $\hbar\omega$ in front of the bracket is forgotten at first, and the factors $\tfrac12$ and $\hbar^2$ are mixed up several times (the oscillator is written with a minus sign and an $\hbar^2$ in front of $P\circ P$ and without the $\tfrac12$ of $m\omega^2Q^2$, \cref{cn:ho-slips}). A student asks where the $1/2\hbar$ in front of the commutator comes from: from the cross terms, with a missing $\hbar\omega$ that does not matter since the terms cancel anyway; the lecturer: ``I only detect calculational mistakes of mine if they lead to wrong results'' \ts{36}{1}{45:37}. Two more questions (about a factor under the square root, and about a ``minus of $PP$'') are answered by recalling that the abstract operators $P\circ P$ have a factor $\tfrac1{2m}$ only, and that the $\hbar^2$ and the minus sign appear when $P=-\mathrm i\hbar\,\mathrm d/\mathrm dx$ is inserted, so the lecturer had ``mixed abstract and representation'' \ts{36}{1}{47:56}.
@@ -214,7 +218,8 @@ On $\mathcal S(\R)$:
   \item $[H,a_-]=-\hbar\omega\,a_- $.
 \end{enumerate}
 \end{proposition}
-\noindent\textbf{Proof.} \ts{36}{1}{46:45} Two rules for commutators are used: the commutator is $\mathbb C$-\emph{bilinear}, additive in each slot, and one can pull out complex numbers from each slot ``without any bars or anything'', which follows immediately from the definition (the lecture says first $\R$-bilinear, then $\mathbb C$-bilinear) \ts{36}{1}{52:24}; and a \emph{product rule} for a composition in one slot,
+\begin{proof}
+\ts{36}{1}{46:45} Two rules for commutators are used: the commutator is $\mathbb C$-\emph{bilinear}, additive in each slot, and one can pull out complex numbers from each slot ``without any bars or anything'', which follows immediately from the definition (the lecture says first $\R$-bilinear, then $\mathbb C$-bilinear) \ts{36}{1}{52:24}; and a \emph{product rule} for a composition in one slot,
 \[
   [A\circ B,C]=A\circ[B,C]+[A,C]\circ B ,
 \]
@@ -233,7 +238,8 @@ where $[Q,Q]=0=[P,P]$ by antisymmetry, and $[P,Q]=-[Q,P]$ \ts{36}{1}{49:57}: thi
 \]
 since $[a_+,a_+]=0$ by antisymmetry and $[a_-,a_+]=\mathbf 1$ by (1): so $[H,a_+]=\hbar\omega\,a_+$ \ts{36}{1}{53:18}. The lecture works this out with several false starts and corrections \ts{36}{1}{54:55}.
 
-\ts{36}{1}{55:26} (3) ``Exactly analogously'': the product rule gives $[a_+a_-,a_-]=a_+[a_-,a_-]+[a_+,a_-]\,a_-=-a_-$ (using (1)), so $[H,a_-]=-\hbar\omega\,a_-$ \ts{36}{1}{55:54}. (The explicit computation is added, not said in class.) $\hfill\square$
+\ts{36}{1}{55:26} (3) ``Exactly analogously'': the product rule gives $[a_+a_-,a_-]=a_+[a_-,a_-]+[a_+,a_-]\,a_-=-a_-$ (using (1)), so $[H,a_-]=-\hbar\omega\,a_-$ \ts{36}{1}{55:54}. (The explicit computation is added, not said in class.)
+\end{proof}
 
 \begin{remark}[The algebraic method (as said in class)]\label{rem:ho-algebraic}
 There are several methods to calculate the spectrum of the harmonic oscillator; this one is called the \emph{algebraic method}, and in a sense it was already used for the angular momentum, where the ladder operators went up and down (\cref{ch:c33}): ``a very similar philosophy''. It is used also a lot in quantum field theory (``people always say, oh, it is like the harmonic oscillator, so nothing is really exactly like the harmonic oscillator unless it is a harmonic oscillator, but the basic ideas are precisely those'') \ts{36}{1}{56:29}.
@@ -268,14 +274,15 @@ Statement (A) says that $a_+\psi$ is an eigenvector of $H$ \emph{provided} $a_+\
 \begin{remark}[Where this is going (as said in class)]\label{rem:ho-plan}
 One shows (A) and (B) first, then (C) and (D). (A) and (B) show that $a_+$ always produces a new eigenvector with a \emph{higher} eigenvalue, so the spectrum is unbounded from above: one can go higher and higher and never hits anything that says ``this is no longer an eigenvalue''. Going down, $\hbar\omega$ after $\hbar\omega$, one finally would violate the inequality (D), so one cannot go down again and again; the only way out is that (C) and (D) hold at the same time, that is, at some point $a_-$ \emph{must} hit the zero vector \ts{36}{1}{1:04:23}.
 \end{remark}
-
-\noindent\textbf{Proof.} (A) \ts{36}{1}{1:05:42} One can change the order of two operators and correct it by the commutator, ``the quick calculation trick, which of course is just the definition of the commutator'':
+\begin{proof}
+(A) \ts{36}{1}{1:05:42} One can change the order of two operators and correct it by the commutator, ``the quick calculation trick, which of course is just the definition of the commutator'':
 \[
   H a_+\psi=a_+H\psi+[H,a_+]\psi=E\,a_+\psi+\hbar\omega\,a_+\psi=(E+\hbar\omega)\,a_+\psi ,
 \]
 using the assumption $H\psi=E\psi$ and \cref{prop:ho-comm}(2) \ts{36}{1}{1:06:12}. ``That is all there is to it''.
 
 \ts{36}{1}{1:06:37} (B) Calculate the norm squared as an inner product, and move $a_+$ to the other side: $\|a_+\psi\|^2=\langle a_+\psi,a_+\psi\rangle=\langle\psi,a_-a_+\psi\rangle$, since $a_+^*=a_-$ on $\mathcal S(\R)$ (which the lecture says is a ``question of domain issues'': on $\mathcal S(\R)$ the technicalities are for the problem sheet) \ts{36}{1}{1:07:23}.
+\end{proof}
 
 \begin{exercise}[Problem sheet (said in class)]
 Show that on $\mathcal S(\R)$ the operators satisfy $\langle a_+\varphi,\chi\rangle=\langle\varphi,a_-\chi\rangle$ for $\varphi,\chi\in\mathcal S(\R)$, that is, $a_-$ is the adjoint of $a_+$ in the sense of symmetric pairs; the technicalities of the domain are left to the sheet \ts{36}{1}{1:07:50}. (Hint, not said in class: $Q$ and $P$ are symmetric on $\mathcal S(\R)$, the second by an integration by parts.)
@@ -399,7 +406,9 @@ In the lecture the formula is written ``$\mathrm e^{-\rho x^2}$ equals the squar
 \begin{corollary}[The ground state is unique up to a factor]\label{cor:ho-unique}
 The eigenspace of $H$ for the eigenvalue $\tfrac12\hbar\omega$ is $\operatorname{span}\{\psi_0\}$, with $\psi_0$ as in \eqref{eq:ho-psi0}: it is one-dimensional.
 \end{corollary}
-\noindent\textbf{Proof.} \ts{36}{1}{1:33:43} How many linearly independent solutions does the equation have? A solution is determined up to a complex multiple (and any complex multiple of an eigenvector is an eigenvector, so that does not count): ``one-dimensional eigenspace, not only one point, but one dimension''. A first-order linear equation has exactly one independent solution: the uniqueness of $\psi_0$ \ts{36}{1}{1:34:04}. Every eigenvector of $H$ with eigenvalue $\tfrac12\hbar\omega$ is annihilated by $a_-$ (by the formula $\|a_-\psi\|^2=\langle\psi,(E/\hbar\omega-\tfrac12)\psi\rangle$ for $E=\tfrac12\hbar\omega$; not said in class), hence a solution. $\hfill\square$
+\begin{proof}
+\ts{36}{1}{1:33:43} How many linearly independent solutions does the equation have? A solution is determined up to a complex multiple (and any complex multiple of an eigenvector is an eigenvector, so that does not count): ``one-dimensional eigenspace, not only one point, but one dimension''. A first-order linear equation has exactly one independent solution: the uniqueness of $\psi_0$ \ts{36}{1}{1:34:04}. Every eigenvector of $H$ with eigenvalue $\tfrac12\hbar\omega$ is annihilated by $a_-$ (by the formula $\|a_-\psi\|^2=\langle\psi,(E/\hbar\omega-\tfrac12)\psi\rangle$ for $E=\tfrac12\hbar\omega$; not said in class), hence a solution.
+\end{proof}
 
 \ts{36}{1}{1:34:32} The eigenspace of the eigenvectors of $H$ for $\tfrac12\hbar\omega$ is just the span of $\psi_0$: ``so it is a one-dimensional eigenspace, there is only, up to the usual ambiguity, one eigenvector''. Apart from the uniqueness there is also the \emph{existence}: ``it is not more, it is also not less''. So here there is finally the existence of one eigenvalue from which one can start; it is the lowest one by construction. ``We know that what we did before is not some fantasy, it really exists'' \ts{36}{1}{1:34:58}. (The next sentence of the subtitles is garbled; it seems to say that one cannot start from another, lower eigenvalue, and that therefore every eigenvalue above is non-degenerate too [?] \ts{36}{1}{1:35:23}.)
 
@@ -439,7 +448,9 @@ with a normalisation constant $c_n$ \ts{36}{1}{1:38:57}. Here $h_n$ is the $n$-t
 \begin{proposition}[The $\psi_n$ lie in the Schwartz space]\label{prop:ho-schwartz}
 For every $n\in\N_0$, $\psi_n\in\mathcal S(\R)$.
 \end{proposition}
-\noindent\textbf{Proof.} \ts{36}{1}{1:40:32} The $\psi_n$ are polynomials times a Gaussian, and a polynomial times a Gaussian is in the Schwartz space (of course also, not said in class, because $a_+$ maps $\mathcal S(\R)$ to itself and $\psi_0\in\mathcal S(\R)$). $\hfill\square$
+\begin{proof}
+\ts{36}{1}{1:40:32} The $\psi_n$ are polynomials times a Gaussian, and a polynomial times a Gaussian is in the Schwartz space (of course also, not said in class, because $a_+$ maps $\mathcal S(\R)$ to itself and $\psi_0\in\mathcal S(\R)$).
+\end{proof}
 
 \noindent \ts{36}{1}{1:40:58} This is good, because now one goes back to the domain issue. The whole time it was said that the calculations are done on $\mathcal S(\R)$; if some of the vectors the calculation led to were outside $\mathcal S(\R)$, then ``we could just kick the whole calculation''. So it is important to observe that the vectors dealt with abstractly are, at the end of the day, polynomials times Gaussians and hence in $\mathcal S(\R)$, all of them, for $n\in\N_0$ \ts{36}{1}{1:41:18}. ``So all we did was legal after all.'' In practice one starts calculating, gets the general ideas, but then needs to look again whether everything was right with the domains, and $\mathcal S(\R)$ was chosen to deal with that \ts{36}{1}{1:41:46}.
 
@@ -458,7 +469,9 @@ If a symmetric operator has as its eigenvectors an orthonormal basis (of vectors
 \begin{corollary}[$H$ is essentially self-adjoint, and the spectrum is complete]\label{cor:ho-esa}
 $H:\mathcal S(\R)\to\mathcal S(\R)$ is essentially self-adjoint: its unique self-adjoint extension is the energy observable of the oscillator.
 \end{corollary}
-\noindent\textbf{Proof.} \ts{36}{1}{1:44:01} ``I said, let us put the $H$ on the $\mathcal S(\R)$, because then we can execute the $P^2$ and the $Q^2$, and we can add them and we stay in $\mathcal S(\R)$. And finally we found that these guys not only are a basis of $L^2$, they are all in $\mathcal S(\R)$''; by \cref{thm:ho-esa}, ``we get it for free that the $H$ is essentially self-adjoint'' \ts{36}{1}{1:44:26}. $\hfill\square$
+\begin{proof}
+\ts{36}{1}{1:44:01} ``I said, let us put the $H$ on the $\mathcal S(\R)$, because then we can execute the $P^2$ and the $Q^2$, and we can add them and we stay in $\mathcal S(\R)$. And finally we found that these guys not only are a basis of $L^2$, they are all in $\mathcal S(\R)$''; by \cref{thm:ho-esa}, ``we get it for free that the $H$ is essentially self-adjoint'' \ts{36}{1}{1:44:26}.
+\end{proof}
 
 \ts{36}{1}{1:44:26} ``So we really have an energy observable.'' If $H$ were not essentially self-adjoint, there would either be no self-adjoint extension, so no observable corresponding to it, or there would be several; and then ``where is your physical input which one to choose?'' So a physics problem was really defined by the operator written down in the beginning, and one only knows now that it was solved \ts{36}{1}{1:44:51}. Pedagogically this is a little tricky: one would like to say that this is a problem well defined from the beginning; but in order to say that this is really a physics problem, really an observable, one has to go through all these steps, ``and coming back you see, oh, it all fits together, and then you know it is fine'' \ts{36}{1}{1:45:11}.
 
