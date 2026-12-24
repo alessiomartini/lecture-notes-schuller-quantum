@@ -92,7 +92,7 @@ Let $A$ be a linear map on a Hilbert space $\mathcal H$ of arbitrary dimension (
 \]
 (standard notation: index $\lambda$) is called a \textbf{spectral family} (Spektralschar, also called a resolution of the identity [not said in class]) \textbf{of $A$} if it satisfies the following four conditions \ts{7}{1}{31:51}.
 \begin{enumerate}
-  \item \emph{Projectors, ordered.} For all $\lambda_1,\lambda_2\in\R$:
+  \item \emph{Projectors, ordered.} Every $E_\lambda$ is self-adjoint [not said in class, but needed: otherwise the $E_\lambda$ are only idempotent], and for all $\lambda_1,\lambda_2\in\R$:
   \begin{equation}\label{eq:sg-c1}
     E_{\lambda_1}\circ E_{\lambda_2}=E_{\min(\lambda_1,\lambda_2)}.
   \end{equation}
@@ -100,7 +100,7 @@ Let $A$ be a linear map on a Hilbert space $\mathcal H$ of arbitrary dimension (
   \begin{equation}\label{eq:sg-c2}
     \lim_{\epsilon\to0^+}E_{\lambda+\epsilon}=E_\lambda,
   \end{equation}
-  with the limit taken in the operator norm on $\mathrm{Hom}(\mathcal H,\mathcal H)$ induced by the norm of $\mathcal H$.
+  meant \emph{strongly}, i.e.\ $E_{\lambda+\epsilon}\psi\to E_\lambda\psi$ for every $\psi\in\mathcal H$; the limits in \eqref{eq:sg-c3} are meant in the same way (in class the operator norm is named instead, see \cref{cn:sg-strong}).
   \item \emph{Decomposition of the identity.}
   \begin{equation}\label{eq:sg-c3}
     \lim_{\lambda\to-\infty}E_\lambda=0,\qquad\lim_{\lambda\to+\infty}E_\lambda=\mathrm{id}_{\mathcal H},
@@ -114,13 +114,17 @@ Let $A$ be a linear map on a Hilbert space $\mathcal H$ of arbitrary dimension (
 \end{definition}
 Conditions 1--3 do not involve $A$ at all: they hold for any spectral family of any operator $B$ or $C$ as well. Only condition 4 links the family to the given $A$ \ts{7}{1}{38:33}. Details of each condition follow.
 
-\emph{Condition 1.} Each $E_\lambda$ is a linear map $\mathcal H\to\mathcal H$ and one may compose them. Taking $\lambda_1=\lambda_2=\lambda$ gives $E_\lambda\circ E_\lambda=E_\lambda$: every member is a \textbf{projector}. But the family is \emph{not} one of orthogonal projectors: orthogonal projectors for different parameters would give $E_{\lambda_1}\circ E_{\lambda_2}=0$ as in \cref{ch:c06}; here the composition is the member with the smaller index, and since the minimum is symmetric the order of composition does not matter either \ts{7}{1}{35:05}.
+\emph{Condition 1.} Each $E_\lambda$ is a linear map $\mathcal H\to\mathcal H$ and one may compose them. Taking $\lambda_1=\lambda_2=\lambda$ gives $E_\lambda\circ E_\lambda=E_\lambda$: every member is a \textbf{projector}. But the members are \emph{not} orthogonal \emph{to each other}: mutually orthogonal projectors for different parameters would give $E_{\lambda_1}\circ E_{\lambda_2}=0$ as in \cref{ch:c06}; here the composition is the member with the smaller index, and since the minimum is symmetric the order of composition does not matter either \ts{7}{1}{35:05}.
 
 \begin{remark}[Picture of condition 1 (as said in class)]\label{rem:sg-pic}
-Draw $\mathcal H$ as one axis, however infinite-dimensional it is. If $E_{\lambda_1}$ projects onto one subspace and $E_{\lambda_2}$ ($\lambda_1<\lambda_2$) onto a larger one, then projecting first onto the smaller and afterwards onto the larger leaves the projection onto the smaller: ``the smaller wins''. Orthogonal projectors would instead project onto regions without overlap, so that doing one after the other gives $0$. ``I do not know whether the picture really brings something'' \ts{7}{1}{37:51}. By condition 3 the subspaces grow with $\lambda$: as $\lambda$ increases less is projected away, and for $\lambda\to\infty$ nothing is projected away and one projects on the whole of $\mathcal H$ \ts{7}{1}{43:25}.
+Draw $\mathcal H$ as one axis, however infinite-dimensional it is. If $E_{\lambda_1}$ projects onto one subspace and $E_{\lambda_2}$ ($\lambda_1<\lambda_2$) onto a larger one, then projecting first onto the smaller and afterwards onto the larger leaves the projection onto the smaller: ``the smaller wins''. Orthogonal projectors would instead project onto regions without overlap, so that doing one after the other gives $0$. ``I do not know whether the picture really brings something'' \ts{7}{1}{37:51}. By condition 1 the subspaces grow with $\lambda$: as $\lambda$ increases less is projected away, and for $\lambda\to\infty$ nothing is projected away and one projects on the whole of $\mathcal H$ \ts{7}{1}{43:25}.
 \end{remark}
 
-\emph{Condition 2.} Right continuity means that approaching $\lambda$ from the right (only with positive $\epsilon$), $E_{\lambda+\epsilon}$ tends to the value $E_\lambda$ exactly at $\lambda$. On $\mathrm{Hom}(\mathcal H,\mathcal H)$ one can put a norm, the operator norm inherited from the norm on $\mathcal H$, and the limit refers to it. A drawing with a $\mathrm{Hom}$-valued axis is hopeless ($\mathrm{Hom}(\mathcal H,\mathcal H)$ is very high-dimensional), but one may imagine a function with a jump at $\lambda$ whose value at $\lambda$ is the \emph{upper} value (filled dot on the right-hand branch): coming from the right it is continuous there, coming from the left it is not (it would be left-continuous if the dot sat on the lower branch). A function is continuous if it is right- and left-continuous; ``we require only right-continuity, otherwise we could require continuity at once'' \ts{7}{1}{41:59}.
+\begin{coursenote}[Strong limit, not operator norm]\label{cn:sg-strong}
+In class the limit of condition 2 is taken in the operator norm. That is too strong: for the position operator the difference of E at lambda+epsilon and at lambda is multiplication by the indicator function of an interval, which has norm 1 for every epsilon, so the main example would violate the condition. The limits are meant on each fixed vector (strong convergence), as in Part II.
+\end{coursenote}
+
+\emph{Condition 2.} Right continuity means that approaching $\lambda$ from the right (only with positive $\epsilon$), $E_{\lambda+\epsilon}$ tends to the value $E_\lambda$ exactly at $\lambda$. On $\mathrm{Hom}(\mathcal H,\mathcal H)$ one can put a norm, the operator norm inherited from the norm on $\mathcal H$, and in class the limit refers to it. A drawing with a $\mathrm{Hom}$-valued axis is hopeless ($\mathrm{Hom}(\mathcal H,\mathcal H)$ is very high-dimensional), but one may imagine a function with a jump at $\lambda$ whose value at $\lambda$ is the \emph{upper} value (filled dot on the right-hand branch): coming from the right it is continuous there, coming from the left it is not (it would be left-continuous if the dot sat on the lower branch). A function is continuous if it is right- and left-continuous; ``we require only right-continuity, otherwise we could require continuity at once'' \ts{7}{1}{41:59}.
 
 \emph{Condition 3.} This is what ``decomposition of the identity'' means: the limit at $-\infty$ is the zero map and the one at $+\infty$ the identity on $\mathcal H$ \ts{7}{1}{42:21}.
 
@@ -253,7 +257,7 @@ Then \eqref{eq:sg-trick} holds: for fixed $x$, $\lambda\mapsto\theta(\lambda-x)$
 \[
   \Bigl(\int\lambda\,\mathrm dE_\lambda f\Bigr)(x)=\int\lambda\,\mathrm d\bigl[\theta(\lambda-x)\bigr]\,f(x)=x\,f(x)
 \]
-(as said in class: ``computing the Stieltjes integral gives exactly this result'' \ts{7}{1}{1:41:34}). And in the picture: draw a wave function $f$; $E_\lambda f$ (the red curve) is $f$ cut off to the left of $\lambda$ and set to zero to the right: $E_\lambda$ projects away the part of the wave function at positions larger than $\lambda$. These are not just any $E_\lambda$ but the ones belonging to $Q$ \ts{7}{1}{1:41:55}. ``Almost the $E_\lambda^{(Q)}$'', since $Q=\int\lambda\,\mathrm dE_\lambda$: once the $E_\lambda$ are known one only has to calculate this Stieltjes integral to get back $Q$ \ts{7}{1}{1:42:58}.
+(as said in class: ``computing the Stieltjes integral gives exactly this result'' \ts{7}{1}{1:41:34}). And in the picture: draw a wave function $f$; $E_\lambda f$ (the red curve) equals $f$ to the left of $\lambda$ and is zero to the right: $E_\lambda$ projects away the part of the wave function at positions larger than $\lambda$. These are not just any $E_\lambda$ but the ones belonging to $Q$ \ts{7}{1}{1:41:55}. ``Almost the $E_\lambda^{(Q)}$'', since $Q=\int\lambda\,\mathrm dE_\lambda$: once the $E_\lambda$ are known one only has to calculate this Stieltjes integral to get back $Q$ \ts{7}{1}{1:42:58}.
 
 \begin{remark}[Derivative and delta (as said in class)]\label{rem:sg-delta}
 The spectral theorem says that to each self-adjoint $A$ there belongs a unique family, containing the full information on $A$; here it is found for each $\lambda$. The naive approach was only to get some idea of how to find it. If one wants to think in derivatives, with smoothings of the step functions and limits, then the delta function is the derivative of the theta function; this is how one comes to it. In general it is hard to find the spectral family of a self-adjoint operator, ``but there is no alternative if you work on infinite-dimensional vector spaces, for everything else goes wrong'' \ts{7}{1}{1:43:38}.

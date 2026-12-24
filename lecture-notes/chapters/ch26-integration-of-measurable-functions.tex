@@ -80,7 +80,7 @@ Let $(M,\Sigma,\mu)$ be a measure space and $(\overline{\R},\overline\Sigma)$ th
   \int f\,\mathrm d\mu\;\in\;\overline{\R}
   \;:=\;\sup\Bigl\{\sum_{z\in s(M)}z\,\mu\bigl(s^{-1}(\{z\})\bigr)\;\Bigm|\;s\text{ simple},\ s\le f\Bigr\}
 \]
-\ts{26}{1}{20:28} where $s\le f$ means $s(m)\le f(m)$ for all $m\in M$ (pointwise) \ts{26}{1}{22:25}.
+\ts{26}{1}{20:28} where $s\le f$ means $s(m)\le f(m)$ for all $m\in M$ (pointwise) [and $0\cdot\infty:=0$, needed when $s$ vanishes on a set of infinite measure] \ts{26}{1}{22:25}.
 \end{definition}
 
 The symbol $\int f\,\mathrm d\mu$ is just a symbol: no $x$'s flying around, and $\mathrm d\mu$ is only part of the symbol \ts{26}{1}{20:58}. Comments \ts{26}{1}{22:50}.
@@ -219,7 +219,7 @@ where $f=f^+-f^-$ with the pointwise maxima
 Schuller first says that $f^-$ is the pointwise minimum of $-f$ and the zero function. Students point out that this is wrong, and he agrees (``yes, thank you, now it's right''); it must be the \emph{maximum} of $-f$ and $0$ (equivalently $f^-=-\min(f,0)$), so that $f^-\ge0$ and $f=f^+-f^-$ \ts{26}{1}{55:12}. Also, in the same passage he first writes the decomposition with the wrong sign (``minus $f^-$'').
 \end{coursenote}
 
-One might think this is some absolute-convergence criterion. No: it is the \emph{plus and minus parts separately} that must have finite integral. Why: how does one write the integral of a general function? One reduces it to integrals of non-negative functions, which are the two non-negative functions $f^+$ and $f^-$ \ts{26}{1}{56:10}.
+One might think this is some absolute-convergence criterion. In class the answer is no: it is the \emph{plus and minus parts separately} that must have finite integral. [The two are the same: $|f|=f^++f^-$, so $\int|f|\,\mathrm d\mu<\infty$ exactly when both parts have finite integral.] Why: how does one write the integral of a general function? One reduces it to integrals of non-negative functions, which are the two non-negative functions $f^+$ and $f^-$ \ts{26}{1}{56:10}.
 
 \begin{definition}[Integral of an integrable function]\label{def:in-integral-gen}
 For an integrable function $f$,
@@ -263,7 +263,7 @@ Before, one had to restrict to positive real numbers, because the non-negative f
 \begin{theorem}[Dominated convergence]\label{thm:in-dct}
 Let $f_1,f_2,\dots$ be a sequence of \emph{measurable} functions (one does not have to check the extra criterion) such that
 \begin{enumerate}
-  \item[(a)] the sequence converges almost everywhere pointwise to a function $f$: for almost every $m\in M$, $f_n(m)\to f(m)$; it is not even assumed that $f$ is measurable \ts{26}{1}{1:05:04};
+  \item[(a)] the sequence converges almost everywhere pointwise to a function $f$: for almost every $m\in M$, $f_n(m)\to f(m)$; it is not even assumed that $f$ is measurable [so in class; strictly one must assume it, or redefine $f$ on a null set, unless the measure space is complete: otherwise conclusion 1 can fail] \ts{26}{1}{1:05:04};
   \item[(b)] there is a non-negative measurable function $g$, the ``dominant player'', with $\int g\,\mathrm d\mu<\infty$ (so $g$ is non-negative and integrable), such that for all $n$
   \[
     |f_n(m)|\le g(m)\quad\text{almost everywhere}
@@ -292,7 +292,7 @@ Schuller says the integral in result 2 ``will be finite''; after the break he co
 \end{aside}
 
 \begin{enumerate}
-  \item In the properties of the integrable functions $f,g$ must go to $\R$, not to $\overline{\R}$: otherwise property 2 (linearity) could produce diverging integrals on the right-hand side while the left-hand side does not. For instance $f=g$, $\alpha=-1$, each $\int f\,\mathrm d\mu=\infty$: the left is $\int 0\,\mathrm d\mu=0$, the right is $\infty-\infty$, undefined. This can only happen with $\overline{\R}$ \ts{26}{1}{1:10:29}.
+  \item In the properties of the integrable functions $f,g$ must go to $\R$, not to $\overline{\R}$: otherwise property 2 (linearity) could produce diverging integrals on the right-hand side while the left-hand side does not. For instance $f=g$, $\alpha=-1$, each $\int f\,\mathrm d\mu=\infty$: the left is $\int 0\,\mathrm d\mu=0$, the right is $\infty-\infty$, undefined. This can only happen with $\overline{\R}$ [the example as said does not fit, since integrable functions have finite integrals; the real obstacle is that $f+\alpha g$ is not defined at the points where it reads $\infty-\infty$, which for integrable functions form a null set] \ts{26}{1}{1:10:29}.
   \item A student asks whether it would not be enough to say $f$ and $g$ map to $\R$ almost everywhere. Schuller: ``you could probably make additional assumptions, but then it becomes even more (complicated)''; the restriction stated is the one one usually makes at this point; he forgot it ``because I was too sloppy'' \ts{26}{1}{1:11:16}.
   \item The result ``less than infinity'' of dominated convergence is $0$ (see the course note above).
   \item In the Markov inequality, the picture shows that one needs the pre-image of the entire set of values above $z$, not of the single point. A student remarks that this is the pre-image of $[z,\infty]$ with respect to $f$; ``yes, that's right. The picture was right, and my ability to translate the picture into the formula seems to be seriously not there today''. The inequality direction is also as in \cref{prop:in-prop}: $z\,\mu(f^{-1}([z,\infty]))\le\int f\,\mathrm d\mu$ \ts{26}{1}{1:12:48}.
